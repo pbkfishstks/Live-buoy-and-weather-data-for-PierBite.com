@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T14:05:13.778710+00:00",
+  "generated_at_utc": "2026-12-04T15:05:12.667630+00:00",
   "stations": {
     "tr1": {
       "available": true,
@@ -37,15 +37,15 @@
     },
     "SGNW3": {
       "available": true,
-      "observed_at_utc": "2026-12-04T13:40:00+00:00",
+      "observed_at_utc": "2026-12-04T14:40:00+00:00",
       "wind_dir": "SE",
-      "wind_mph": 21.9,
-      "gust_mph": 25.3,
+      "wind_mph": 19.7,
+      "gust_mph": 21.9,
       "wave_ft": null,
       "water_temp_f": null,
       "water_change_24h_f": null,
       "water_change_72h_f": null,
-      "pressure_hpa": 1011.9,
+      "pressure_hpa": 1011.4,
       "pressure_tendency_3h_hpa": null,
       "label": "Sheboygan, WI shore station (NDBC SGNW3)",
       "lat": 43.749,
@@ -200,24 +200,59 @@
     "LMZ643": {
       "label": "Sheboygan to Port Washington WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "TODAY",
+        "wind_dir": "SE",
+        "wind_mph_low": 5.8,
+        "wind_mph_high": 28.8,
+        "wave_ft_low": 4.0,
+        "wave_ft_high": 6.0,
+        "detailed_text": "Southeast wind 15 to 25 knots becoming 15 to 20 knots with gusts to around 25 knots late in the morning, then becoming 10 to 20 knots early in the afternoon becoming south 5 to 10 knots late in the afternoon. Patchy fog through the day. rain in the morning. Chance of rain early in the afternoon, then slight chance of rain late in the afternoon. Waves 4 to 6 feet building to 5 to 7 feet in the late morning and early afternoon, then subsiding to 3 to 4 feet late in the afternoon.",
+        "upcoming": [
+          {
+            "period_name": "TONIGHT",
+            "wind_dir": "SW",
+            "wind_mph_low": 5.8,
+            "wind_mph_high": 23.0,
+            "wave_ft_low": 2.0,
+            "wave_ft_high": 4.0,
+            "detailed_text": "Southwest wind 5 to 10 knots veering west late in the evening, then becoming north 10 to 15 knots after midnight becoming 10 to 20 knots early in the morning. Patchy fog through the night. chance of rain through the night. Waves 2 to 4 feet subsiding to 1 to 2 feet in the late evening and overnight."
+          },
+          {
+            "period_name": "SATURDAY",
+            "wind_dir": "NE",
+            "wind_mph_low": 11.5,
+            "wind_mph_high": 23.0,
+            "wave_ft_low": 3.0,
+            "wave_ft_high": 4.0,
+            "detailed_text": "Northeast wind 15 to 20 knots easing to 10 to 15 knots late in the afternoon. Cloudy. Waves 3 to 4 feet building to 3 to 5 feet late in the morning, then building to 4 to 6 feet early in the afternoon subsiding to 3 to 4 feet late in the afternoon."
+          },
+          {
+            "period_name": "SATURDAY NIGHT",
+            "wind_dir": "E",
+            "wind_mph_low": 11.5,
+            "wind_mph_high": 23.0,
+            "wave_ft_low": 3.0,
+            "wave_ft_high": 4.0,
+            "detailed_text": "East wind 10 to 15 knots becoming southeast 15 to 20 knots in the late evening and early morning, then becoming 10 to 20 knots early in the morning. Slight chance of rain through the night. patchy fog after midnight. Waves 3 to 4 feet. Wave heights are for ice free areas."
+          }
+        ]
       },
       "alert": {
         "active": true,
-        "headline": "Small Craft Advisory issued December 4 at 3:31AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
+        "headline": "Small Craft Advisory issued December 4 at 9:04AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
         "event": "Small Craft Advisory",
         "severity": "Minor",
-        "effective_utc": "2026-12-04T03:31:00-06:00",
-        "expires_utc": "2026-12-04T11:45:00-06:00"
+        "effective_utc": "2026-12-04T09:04:00-06:00",
+        "expires_utc": "2026-12-04T17:15:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Small Craft Advisory issued December 4 at 3:31AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
+          "headline": "Small Craft Advisory issued December 4 at 9:04AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
           "event": "Small Craft Advisory",
           "severity": "Minor",
-          "effective_utc": "2026-12-04T03:31:00-06:00",
-          "expires_utc": "2026-12-04T11:45:00-06:00",
+          "effective_utc": "2026-12-04T09:04:00-06:00",
+          "expires_utc": "2026-12-04T17:15:00-06:00",
           "description": "* WHAT...South winds 10 to 20 kt with gusts up to 25 kt and\nwaves 4 to 7 ft expected.\n\n* WHERE...Nearshore Waters from Sheboygan to North Point\nLighthouse.\n\n* WHEN...Until 8 PM CST this evening.\n\n* IMPACTS...Conditions will be hazardous to small craft."
         }
       ],
@@ -268,19 +303,19 @@
       },
       "alert": {
         "active": true,
-        "headline": "Small Craft Advisory issued December 4 at 3:31AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
+        "headline": "Small Craft Advisory issued December 4 at 9:04AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
         "event": "Small Craft Advisory",
         "severity": "Minor",
-        "effective_utc": "2026-12-04T03:31:00-06:00",
-        "expires_utc": "2026-12-04T11:45:00-06:00"
+        "effective_utc": "2026-12-04T09:04:00-06:00",
+        "expires_utc": "2026-12-04T17:15:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Small Craft Advisory issued December 4 at 3:31AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
+          "headline": "Small Craft Advisory issued December 4 at 9:04AM CST until December 4 at 8:00PM CST by NWS Milwaukee/Sullivan WI",
           "event": "Small Craft Advisory",
           "severity": "Minor",
-          "effective_utc": "2026-12-04T03:31:00-06:00",
-          "expires_utc": "2026-12-04T11:45:00-06:00",
+          "effective_utc": "2026-12-04T09:04:00-06:00",
+          "expires_utc": "2026-12-04T17:15:00-06:00",
           "description": "* WHAT...South winds 10 to 20 kt with gusts up to 25 kt and\nwaves 4 to 7 ft expected.\n\n* WHERE...Nearshore Waters from Sheboygan to North Point\nLighthouse.\n\n* WHEN...Until 8 PM CST this evening.\n\n* IMPACTS...Conditions will be hazardous to small craft."
         }
       ],
@@ -418,95 +453,95 @@
   "station_history": {
     "mtw": {
       "available": true,
-      "observed_at_utc": "2026-12-04T13:50:00+00:00",
-      "current_wind_dir": "ESE",
-      "current_wind_mph": 12.7,
+      "observed_at_utc": "2026-12-04T14:20:00+00:00",
+      "current_wind_dir": "SE",
+      "current_wind_mph": 13.8,
       "actual_hours_covered": 72,
       "hourly": [
         {
           "hours_ago": 72,
-          "dir": "SSE",
-          "mph": 4.6
-        },
-        {
-          "hours_ago": 71,
           "dir": "S",
           "mph": 6.9
         },
         {
-          "hours_ago": 70,
+          "hours_ago": 71,
           "dir": "SSW",
           "mph": 13.8
         },
         {
-          "hours_ago": 69,
+          "hours_ago": 70,
           "dir": "SSW",
           "mph": 9.2
+        },
+        {
+          "hours_ago": 69,
+          "dir": "S",
+          "mph": 15.0
         },
         {
           "hours_ago": 68,
           "dir": "S",
-          "mph": 15.0
+          "mph": 12.7
         },
         {
           "hours_ago": 67,
           "dir": "S",
-          "mph": 12.7
+          "mph": 15.0
         },
         {
           "hours_ago": 66,
           "dir": "S",
-          "mph": 15.0
+          "mph": 12.7
         },
         {
           "hours_ago": 65,
           "dir": "S",
-          "mph": 12.7
+          "mph": 9.2
         },
         {
           "hours_ago": 64,
           "dir": "S",
-          "mph": 9.2
+          "mph": 11.5
         },
         {
           "hours_ago": 63,
           "dir": "S",
-          "mph": 11.5
+          "mph": 12.8
         },
         {
           "hours_ago": 62,
           "dir": "S",
-          "mph": 12.8
+          "mph": 12.7
         },
         {
           "hours_ago": 61,
           "dir": "S",
-          "mph": 12.7
-        },
-        {
-          "hours_ago": 60,
-          "dir": "S",
           "mph": 8.1
         },
         {
-          "hours_ago": 59,
+          "hours_ago": 60,
           "dir": "SSW",
           "mph": 6.9
         },
         {
-          "hours_ago": 58,
+          "hours_ago": 59,
           "dir": "SW",
           "mph": 5.8
         },
         {
-          "hours_ago": 57,
+          "hours_ago": 58,
           "dir": "SSW",
           "mph": 6.9
         },
         {
-          "hours_ago": 56,
+          "hours_ago": 57,
           "dir": "SSW",
           "mph": 9.2
+        },
+        {
+          "hours_ago": 56,
+          "dir": "SSW",
+          "mph": 10.4
         },
         {
           "hours_ago": 55,
@@ -516,101 +551,101 @@
         {
           "hours_ago": 54,
           "dir": "SSW",
-          "mph": 10.4
+          "mph": 6.9
         },
         {
           "hours_ago": 53,
-          "dir": "SSW",
-          "mph": 6.9
+          "dir": "SSE",
+          "mph": 4.6
         },
         {
           "hours_ago": 52,
           "dir": "SSE",
-          "mph": 4.6
-        },
-        {
-          "hours_ago": 51,
-          "dir": "SSE",
           "mph": 3.4
         },
         {
-          "hours_ago": 50,
+          "hours_ago": 51,
           "dir": "SW",
           "mph": 3.4
         },
         {
-          "hours_ago": 49,
+          "hours_ago": 50,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "SSW",
           "mph": 4.6
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "SSW",
           "mph": 11.4
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "S",
           "mph": 9.2
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "S",
           "mph": 11.5
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "S",
           "mph": 9.2
+        },
+        {
+          "hours_ago": 44,
+          "dir": "S",
+          "mph": 10.4
         },
         {
           "hours_ago": 43,
           "dir": "S",
-          "mph": 10.4
+          "mph": 9.2
         },
         {
           "hours_ago": 42,
           "dir": "S",
-          "mph": 9.2
+          "mph": 11.4
         },
         {
           "hours_ago": 41,
           "dir": "S",
-          "mph": 11.4
+          "mph": 9.2
         },
         {
           "hours_ago": 40,
           "dir": "S",
-          "mph": 9.2
+          "mph": 10.4
         },
         {
           "hours_ago": 39,
           "dir": "S",
-          "mph": 10.4
-        },
-        {
-          "hours_ago": 38,
-          "dir": "S",
           "mph": 9.2
         },
         {
-          "hours_ago": 37,
+          "hours_ago": 38,
           "dir": "SSE",
           "mph": 6.9
         },
         {
-          "hours_ago": 36,
+          "hours_ago": 37,
           "dir": "S",
           "mph": 6.9
         },
         {
-          "hours_ago": 35,
+          "hours_ago": 36,
           "dir": "SE",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 35,
+          "dir": "S",
           "mph": 6.9
         },
         {
@@ -620,23 +655,23 @@
         },
         {
           "hours_ago": 33,
-          "dir": "S",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 32,
           "dir": "SSE",
           "mph": 5.7
         },
         {
-          "hours_ago": 31,
+          "hours_ago": 32,
           "dir": "SSW",
           "mph": 4.6
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "SSW",
           "mph": 10.4
+        },
+        {
+          "hours_ago": 30,
+          "dir": "N",
+          "mph": 0.0
         },
         {
           "hours_ago": 29,
@@ -645,148 +680,143 @@
         },
         {
           "hours_ago": 28,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 27,
           "dir": "S",
           "mph": 3.4
         },
         {
-          "hours_ago": 26,
+          "hours_ago": 27,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 25,
+          "hours_ago": 26,
           "dir": "WNW",
           "mph": 4.6
         },
         {
-          "hours_ago": 24,
+          "hours_ago": 25,
           "dir": "W",
           "mph": 5.7
         },
         {
-          "hours_ago": 23,
+          "hours_ago": 24,
           "dir": "NW",
           "mph": 5.7
         },
         {
-          "hours_ago": 22,
+          "hours_ago": 23,
           "dir": "WNW",
           "mph": 5.7
         },
         {
-          "hours_ago": 21,
+          "hours_ago": 22,
           "dir": "NW",
           "mph": 6.9
         },
         {
-          "hours_ago": 20,
+          "hours_ago": 21,
           "dir": "N",
           "mph": 3.4
         },
         {
-          "hours_ago": 19,
+          "hours_ago": 20,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 18,
+          "hours_ago": 19,
           "dir": "NE",
           "mph": 4.7
         },
         {
-          "hours_ago": 17,
+          "hours_ago": 18,
           "dir": "ENE",
           "mph": 6.9
         },
         {
-          "hours_ago": 16,
+          "hours_ago": 17,
           "dir": "NE",
           "mph": 5.7
         },
         {
-          "hours_ago": 15,
+          "hours_ago": 16,
           "dir": "E",
           "mph": 3.4
         },
         {
-          "hours_ago": 14,
+          "hours_ago": 15,
           "dir": "N",
           "mph": 4.6
         },
         {
-          "hours_ago": 13,
+          "hours_ago": 14,
           "dir": "S",
           "mph": 3.4
         },
         {
-          "hours_ago": 12,
+          "hours_ago": 13,
           "dir": "NNW",
           "mph": 4.6
         },
         {
-          "hours_ago": 11,
+          "hours_ago": 12,
           "dir": "SSE",
           "mph": 5.7
         },
         {
-          "hours_ago": 10,
+          "hours_ago": 11,
           "dir": "ENE",
           "mph": 6.9
         },
         {
-          "hours_ago": 9,
+          "hours_ago": 10,
           "dir": "NE",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 9,
+          "dir": "ENE",
           "mph": 6.9
         },
         {
           "hours_ago": 8,
           "dir": "ENE",
-          "mph": 6.9
+          "mph": 8.1
         },
         {
           "hours_ago": 7,
           "dir": "ENE",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 6,
-          "dir": "ENE",
           "mph": 9.2
         },
         {
-          "hours_ago": 5,
+          "hours_ago": 6,
           "dir": "E",
           "mph": 10.3
         },
         {
-          "hours_ago": 4,
+          "hours_ago": 5,
           "dir": "E",
           "mph": 11.4
         },
         {
-          "hours_ago": 3,
+          "hours_ago": 4,
           "dir": "ESE",
           "mph": 12.8
         },
         {
-          "hours_ago": 2,
+          "hours_ago": 3,
           "dir": "ESE",
           "mph": 13.8
         },
         {
-          "hours_ago": 1,
+          "hours_ago": 2,
           "dir": "ESE",
           "mph": 12.7
         },
         {
-          "hours_ago": 0,
+          "hours_ago": 1,
           "dir": "ESE",
-          "mph": 12.7
+          "mph": 13.9
         }
       ],
       "label": "Manitowoc Airport",
@@ -798,112 +828,112 @@
       "observed_at_utc": "2026-12-03T23:40:00+00:00",
       "current_wind_dir": "N",
       "current_wind_mph": 5.2,
-      "actual_hours_covered": 58,
+      "actual_hours_covered": 57,
       "hourly": [
         {
           "hours_ago": 72,
           "dir": "S",
-          "mph": 9.8
+          "mph": 13.1
         },
         {
           "hours_ago": 71,
           "dir": "S",
-          "mph": 13.1
-        },
-        {
-          "hours_ago": 70,
-          "dir": "S",
           "mph": 12.7
         },
         {
-          "hours_ago": 69,
+          "hours_ago": 70,
           "dir": "SSW",
           "mph": 9.0
         },
         {
-          "hours_ago": 68,
+          "hours_ago": 69,
           "dir": "S",
           "mph": 12.2
         },
         {
-          "hours_ago": 67,
+          "hours_ago": 68,
           "dir": "SSE",
           "mph": 15.2
         },
         {
-          "hours_ago": 66,
+          "hours_ago": 67,
           "dir": "SSE",
           "mph": 19.0
         },
         {
-          "hours_ago": 65,
+          "hours_ago": 66,
           "dir": "SSE",
           "mph": 16.8
         },
         {
-          "hours_ago": 64,
+          "hours_ago": 65,
           "dir": "SSE",
           "mph": 15.9
         },
         {
-          "hours_ago": 63,
+          "hours_ago": 64,
           "dir": "SE",
           "mph": 16.3
         },
         {
-          "hours_ago": 62,
+          "hours_ago": 63,
           "dir": "SE",
           "mph": 16.2
         },
         {
-          "hours_ago": 61,
+          "hours_ago": 62,
           "dir": "SE",
           "mph": 17.3
         },
         {
-          "hours_ago": 60,
+          "hours_ago": 61,
           "dir": "SSE",
           "mph": 17.4
         },
         {
-          "hours_ago": 59,
+          "hours_ago": 60,
           "dir": "S",
           "mph": 14.9
         },
         {
-          "hours_ago": 58,
+          "hours_ago": 59,
           "dir": "SSW",
           "mph": 5.8
         },
         {
-          "hours_ago": 57,
+          "hours_ago": 58,
           "dir": "SSW",
           "mph": 4.5
         },
         {
-          "hours_ago": 56,
+          "hours_ago": 57,
           "dir": "SSW",
           "mph": 4.2
         },
         {
-          "hours_ago": 55,
+          "hours_ago": 56,
           "dir": "SW",
           "mph": 3.6
         },
         {
-          "hours_ago": 54,
+          "hours_ago": 55,
           "dir": "SSW",
           "mph": 3.8
         },
         {
-          "hours_ago": 53,
+          "hours_ago": 54,
           "dir": "SSW",
           "mph": 6.2
         },
         {
-          "hours_ago": 52,
+          "hours_ago": 53,
           "dir": "S",
           "mph": 6.7
+        },
+        {
+          "hours_ago": 52,
+          "dir": "S",
+          "mph": 9.0
         },
         {
           "hours_ago": 51,
@@ -912,53 +942,53 @@
         },
         {
           "hours_ago": 50,
-          "dir": "S",
-          "mph": 9.0
-        },
-        {
-          "hours_ago": 49,
           "dir": "SSW",
           "mph": 5.7
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "SSW",
           "mph": 5.3
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "S",
           "mph": 10.3
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "S",
           "mph": 10.2
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "S",
           "mph": 10.9
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "SSE",
           "mph": 13.6
         },
         {
-          "hours_ago": 43,
+          "hours_ago": 44,
           "dir": "SSE",
           "mph": 12.6
         },
         {
-          "hours_ago": 42,
+          "hours_ago": 43,
           "dir": "SSE",
           "mph": 12.9
         },
         {
-          "hours_ago": 41,
+          "hours_ago": 42,
           "dir": "SSE",
           "mph": 11.2
+        },
+        {
+          "hours_ago": 41,
+          "dir": "SSE",
+          "mph": 10.9
         },
         {
           "hours_ago": 40,
@@ -967,131 +997,126 @@
         },
         {
           "hours_ago": 39,
-          "dir": "SSE",
-          "mph": 10.9
-        },
-        {
-          "hours_ago": 38,
           "dir": "S",
           "mph": 11.0
         },
         {
-          "hours_ago": 37,
+          "hours_ago": 38,
           "dir": "S",
           "mph": 10.4
         },
         {
-          "hours_ago": 36,
+          "hours_ago": 37,
           "dir": "SSE",
           "mph": 11.8
         },
         {
-          "hours_ago": 35,
+          "hours_ago": 36,
           "dir": "S",
           "mph": 13.1
         },
         {
-          "hours_ago": 34,
+          "hours_ago": 35,
           "dir": "S",
           "mph": 9.7
         },
         {
-          "hours_ago": 33,
+          "hours_ago": 34,
           "dir": "S",
           "mph": 5.9
         },
         {
-          "hours_ago": 32,
+          "hours_ago": 33,
           "dir": "SSW",
           "mph": 4.9
         },
         {
-          "hours_ago": 31,
+          "hours_ago": 32,
           "dir": "SSW",
           "mph": 4.2
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "SSW",
           "mph": 3.5
         },
         {
-          "hours_ago": 29,
+          "hours_ago": 30,
           "dir": "SSW",
           "mph": 4.3
         },
         {
-          "hours_ago": 28,
+          "hours_ago": 29,
           "dir": "SSW",
           "mph": 4.4
         },
         {
-          "hours_ago": 27,
+          "hours_ago": 28,
           "dir": "S",
           "mph": 3.6
         },
         {
-          "hours_ago": 26,
+          "hours_ago": 27,
           "dir": "SSW",
           "mph": 3.4
         },
         {
-          "hours_ago": 25,
+          "hours_ago": 26,
           "dir": "SW",
           "mph": 1.4
         },
         {
-          "hours_ago": 24,
+          "hours_ago": 25,
           "dir": "SSW",
           "mph": 1.2
         },
         {
-          "hours_ago": 23,
+          "hours_ago": 24,
           "dir": "SSW",
           "mph": 1.4
         },
         {
-          "hours_ago": 22,
+          "hours_ago": 23,
           "dir": "SSW",
           "mph": 1.5
         },
         {
-          "hours_ago": 21,
+          "hours_ago": 22,
           "dir": "SSE",
           "mph": 1.6
         },
         {
-          "hours_ago": 20,
+          "hours_ago": 21,
           "dir": "NE",
           "mph": 1.4
         },
         {
-          "hours_ago": 19,
+          "hours_ago": 20,
           "dir": "ENE",
           "mph": 1.3
         },
         {
-          "hours_ago": 18,
+          "hours_ago": 19,
           "dir": "NNE",
           "mph": 6.9
         },
         {
-          "hours_ago": 17,
+          "hours_ago": 18,
           "dir": "N",
           "mph": 5.1
         },
         {
-          "hours_ago": 16,
+          "hours_ago": 17,
           "dir": "N",
           "mph": 4.7
         },
         {
-          "hours_ago": 15,
+          "hours_ago": 16,
           "dir": "N",
           "mph": 6.1
         },
         {
-          "hours_ago": 14,
+          "hours_ago": 15,
           "dir": "N",
           "mph": 5.2
         }
@@ -1108,726 +1133,7 @@
     },
     "KSBM": {
       "available": true,
-      "observed_at_utc": "2026-12-04T13:50:00+00:00",
-      "current_wind_dir": "SE",
-      "current_wind_mph": 9.2,
-      "actual_hours_covered": 72,
-      "hourly": [
-        {
-          "hours_ago": 72,
-          "dir": "SSE",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 71,
-          "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 70,
-          "dir": "SSW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 69,
-          "dir": "S",
-          "mph": 10.4
-        },
-        {
-          "hours_ago": 68,
-          "dir": "S",
-          "mph": 13.8
-        },
-        {
-          "hours_ago": 67,
-          "dir": "S",
-          "mph": 13.8
-        },
-        {
-          "hours_ago": 66,
-          "dir": "SSE",
-          "mph": 11.5
-        },
-        {
-          "hours_ago": 65,
-          "dir": "S",
-          "mph": 13.8
-        },
-        {
-          "hours_ago": 64,
-          "dir": "S",
-          "mph": 10.3
-        },
-        {
-          "hours_ago": 63,
-          "dir": "SSE",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 62,
-          "dir": "S",
-          "mph": 4.6
-        },
-        {
-          "hours_ago": 61,
-          "dir": "S",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 60,
-          "dir": "SW",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 59,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 58,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 57,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 56,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 55,
-          "dir": "SW",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 54,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 53,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 52,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 51,
-          "dir": "S",
-          "mph": 4.7
-        },
-        {
-          "hours_ago": 50,
-          "dir": "SSW",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 49,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 48,
-          "dir": "SW",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 47,
-          "dir": "SSW",
-          "mph": 4.6
-        },
-        {
-          "hours_ago": 46,
-          "dir": "SSW",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 45,
-          "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 44,
-          "dir": "S",
-          "mph": 13.8
-        },
-        {
-          "hours_ago": 43,
-          "dir": "SSW",
-          "mph": 12.7
-        },
-        {
-          "hours_ago": 42,
-          "dir": "SSE",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 41,
-          "dir": "SSE",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 40,
-          "dir": "S",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 39,
-          "dir": "S",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 38,
-          "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 37,
-          "dir": "S",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 36,
-          "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 35,
-          "dir": "SSW",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 34,
-          "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 33,
-          "dir": "SSW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 32,
-          "dir": "SSW",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 31,
-          "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 30,
-          "dir": "S",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 29,
-          "dir": "S",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 28,
-          "dir": "S",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 27,
-          "dir": "SSW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 26,
-          "dir": "SSW",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 25,
-          "dir": "W",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 24,
-          "dir": "SW",
-          "mph": 3.4
-        },
-        {
-          "hours_ago": 23,
-          "dir": "NW",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 22,
-          "dir": "NW",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 21,
-          "dir": "NNW",
-          "mph": 4.6
-        },
-        {
-          "hours_ago": 20,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 19,
-          "dir": "NE",
-          "mph": 4.6
-        },
-        {
-          "hours_ago": 18,
-          "dir": "NE",
-          "mph": 5.8
-        },
-        {
-          "hours_ago": 17,
-          "dir": "E",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 16,
-          "dir": "NE",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 15,
-          "dir": "E",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 14,
-          "dir": "NE",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 13,
-          "dir": "E",
-          "mph": 4.7
-        },
-        {
-          "hours_ago": 12,
-          "dir": "N",
-          "mph": 0.0
-        },
-        {
-          "hours_ago": 11,
-          "dir": "E",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 10,
-          "dir": "ENE",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 9,
-          "dir": "ENE",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 8,
-          "dir": "ENE",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 7,
-          "dir": "ENE",
-          "mph": 11.4
-        },
-        {
-          "hours_ago": 6,
-          "dir": "E",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 5,
-          "dir": "E",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 4,
-          "dir": "E",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 3,
-          "dir": "ESE",
-          "mph": 12.8
-        },
-        {
-          "hours_ago": 2,
-          "dir": "SE",
-          "mph": 10.4
-        },
-        {
-          "hours_ago": 1,
-          "dir": "SE",
-          "mph": 10.4
-        },
-        {
-          "hours_ago": 0,
-          "dir": "SE",
-          "mph": 9.2
-        }
-      ],
-      "label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
-      "lat": 43.77483,
-      "lon": -87.84897
-    },
-    "kww": {
-      "available": true,
-      "observed_at_utc": "2026-12-04T12:48:00+00:00",
-      "current_wind_dir": "ESE",
-      "current_wind_mph": 15.9,
-      "actual_hours_covered": 72,
-      "hourly": [
-        {
-          "hours_ago": 72,
-          "dir": "S",
-          "mph": 8.3
-        },
-        {
-          "hours_ago": 71,
-          "dir": "S",
-          "mph": 8.3
-        },
-        {
-          "hours_ago": 69,
-          "dir": "SSW",
-          "mph": 8.9
-        },
-        {
-          "hours_ago": 68,
-          "dir": "SSW",
-          "mph": 5.4
-        },
-        {
-          "hours_ago": 67,
-          "dir": "S",
-          "mph": 14.8
-        },
-        {
-          "hours_ago": 66,
-          "dir": "S",
-          "mph": 13.2
-        },
-        {
-          "hours_ago": 63,
-          "dir": "S",
-          "mph": 15.4
-        },
-        {
-          "hours_ago": 62,
-          "dir": "S",
-          "mph": 15.2
-        },
-        {
-          "hours_ago": 61,
-          "dir": "S",
-          "mph": 15.0
-        },
-        {
-          "hours_ago": 60,
-          "dir": "S",
-          "mph": 10.5
-        },
-        {
-          "hours_ago": 59,
-          "dir": "SW",
-          "mph": 6.7
-        },
-        {
-          "hours_ago": 58,
-          "dir": "WSW",
-          "mph": 6.3
-        },
-        {
-          "hours_ago": 57,
-          "dir": "SW",
-          "mph": 7.2
-        },
-        {
-          "hours_ago": 56,
-          "dir": "SW",
-          "mph": 8.5
-        },
-        {
-          "hours_ago": 55,
-          "dir": "SSW",
-          "mph": 6.7
-        },
-        {
-          "hours_ago": 54,
-          "dir": "SSW",
-          "mph": 9.4
-        },
-        {
-          "hours_ago": 53,
-          "dir": "SSW",
-          "mph": 7.8
-        },
-        {
-          "hours_ago": 52,
-          "dir": "SSW",
-          "mph": 6.3
-        },
-        {
-          "hours_ago": 51,
-          "dir": "SSW",
-          "mph": 5.6
-        },
-        {
-          "hours_ago": 50,
-          "dir": "WSW",
-          "mph": 1.3
-        },
-        {
-          "hours_ago": 49,
-          "dir": "SW",
-          "mph": 4.7
-        },
-        {
-          "hours_ago": 48,
-          "dir": "S",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 47,
-          "dir": "S",
-          "mph": 9.4
-        },
-        {
-          "hours_ago": 46,
-          "dir": "S",
-          "mph": 10.5
-        },
-        {
-          "hours_ago": 45,
-          "dir": "S",
-          "mph": 9.8
-        },
-        {
-          "hours_ago": 44,
-          "dir": "S",
-          "mph": 12.5
-        },
-        {
-          "hours_ago": 43,
-          "dir": "SSE",
-          "mph": 16.1
-        },
-        {
-          "hours_ago": 42,
-          "dir": "S",
-          "mph": 11.2
-        },
-        {
-          "hours_ago": 41,
-          "dir": "S",
-          "mph": 13.4
-        },
-        {
-          "hours_ago": 40,
-          "dir": "S",
-          "mph": 12.3
-        },
-        {
-          "hours_ago": 39,
-          "dir": "S",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 38,
-          "dir": "S",
-          "mph": 10.5
-        },
-        {
-          "hours_ago": 37,
-          "dir": "S",
-          "mph": 9.6
-        },
-        {
-          "hours_ago": 36,
-          "dir": "S",
-          "mph": 12.5
-        },
-        {
-          "hours_ago": 35,
-          "dir": "S",
-          "mph": 9.4
-        },
-        {
-          "hours_ago": 34,
-          "dir": "SSW",
-          "mph": 9.4
-        },
-        {
-          "hours_ago": 33,
-          "dir": "SSW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 32,
-          "dir": "S",
-          "mph": 4.3
-        },
-        {
-          "hours_ago": 31,
-          "dir": "SSW",
-          "mph": 2.9
-        },
-        {
-          "hours_ago": 30,
-          "dir": "SSW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 29,
-          "dir": "WSW",
-          "mph": 3.8
-        },
-        {
-          "hours_ago": 28,
-          "dir": "NNW",
-          "mph": 1.1
-        },
-        {
-          "hours_ago": 27,
-          "dir": "WNW",
-          "mph": 1.3
-        },
-        {
-          "hours_ago": 26,
-          "dir": "WNW",
-          "mph": 3.1
-        },
-        {
-          "hours_ago": 25,
-          "dir": "W",
-          "mph": 2.0
-        },
-        {
-          "hours_ago": 22,
-          "dir": "NW",
-          "mph": 6.5
-        },
-        {
-          "hours_ago": 21,
-          "dir": "NNE",
-          "mph": 2.9
-        },
-        {
-          "hours_ago": 20,
-          "dir": "NE",
-          "mph": 4.3
-        },
-        {
-          "hours_ago": 19,
-          "dir": "ENE",
-          "mph": 2.2
-        },
-        {
-          "hours_ago": 18,
-          "dir": "NE",
-          "mph": 2.5
-        },
-        {
-          "hours_ago": 17,
-          "dir": "NE",
-          "mph": 5.4
-        },
-        {
-          "hours_ago": 16,
-          "dir": "NNE",
-          "mph": 7.2
-        },
-        {
-          "hours_ago": 14,
-          "dir": "NE",
-          "mph": 5.1
-        },
-        {
-          "hours_ago": 13,
-          "dir": "NE",
-          "mph": 10.3
-        },
-        {
-          "hours_ago": 12,
-          "dir": "ENE",
-          "mph": 11.0
-        },
-        {
-          "hours_ago": 11,
-          "dir": "ENE",
-          "mph": 12.3
-        },
-        {
-          "hours_ago": 10,
-          "dir": "ENE",
-          "mph": 15.7
-        },
-        {
-          "hours_ago": 9,
-          "dir": "NE",
-          "mph": 14.1
-        },
-        {
-          "hours_ago": 8,
-          "dir": "NE",
-          "mph": 15.4
-        },
-        {
-          "hours_ago": 7,
-          "dir": "ENE",
-          "mph": 13.9
-        },
-        {
-          "hours_ago": 6,
-          "dir": "ENE",
-          "mph": 16.6
-        },
-        {
-          "hours_ago": 5,
-          "dir": "ENE",
-          "mph": 11.6
-        },
-        {
-          "hours_ago": 4,
-          "dir": "E",
-          "mph": 13.6
-        },
-        {
-          "hours_ago": 3,
-          "dir": "E",
-          "mph": 15.0
-        },
-        {
-          "hours_ago": 2,
-          "dir": "ESE",
-          "mph": 14.5
-        },
-        {
-          "hours_ago": 1,
-          "dir": "ESE",
-          "mph": 15.9
-        }
-      ],
-      "label": "Kewaunee MET station (nearest continuously-reporting wind station)",
-      "lat": 44.465,
-      "lon": -87.49572
-    },
-    "KSUE": {
-      "available": true,
-      "observed_at_utc": "2026-12-04T13:50:00+00:00",
+      "observed_at_utc": "2026-12-04T14:20:00+00:00",
       "current_wind_dir": "SE",
       "current_wind_mph": 11.5,
       "actual_hours_covered": 72,
@@ -1844,13 +1150,727 @@
         },
         {
           "hours_ago": 70,
-          "dir": "SSW",
-          "mph": 8.1
+          "dir": "S",
+          "mph": 10.4
         },
         {
           "hours_ago": 69,
           "dir": "S",
+          "mph": 13.8
+        },
+        {
+          "hours_ago": 68,
+          "dir": "S",
+          "mph": 13.8
+        },
+        {
+          "hours_ago": 67,
+          "dir": "SSE",
+          "mph": 11.5
+        },
+        {
+          "hours_ago": 66,
+          "dir": "S",
+          "mph": 13.8
+        },
+        {
+          "hours_ago": 65,
+          "dir": "S",
+          "mph": 10.3
+        },
+        {
+          "hours_ago": 64,
+          "dir": "SSE",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 63,
+          "dir": "S",
+          "mph": 4.6
+        },
+        {
+          "hours_ago": 62,
+          "dir": "S",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 61,
+          "dir": "SW",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 60,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 59,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 58,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 57,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 56,
+          "dir": "SW",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 55,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 54,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 53,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 52,
+          "dir": "S",
+          "mph": 4.7
+        },
+        {
+          "hours_ago": 51,
+          "dir": "SSW",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 50,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 49,
+          "dir": "SW",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 48,
+          "dir": "SSW",
+          "mph": 4.6
+        },
+        {
+          "hours_ago": 47,
+          "dir": "SSW",
+          "mph": 9.2
+        },
+        {
+          "hours_ago": 46,
+          "dir": "S",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 45,
+          "dir": "S",
+          "mph": 13.8
+        },
+        {
+          "hours_ago": 44,
+          "dir": "SSW",
+          "mph": 12.7
+        },
+        {
+          "hours_ago": 43,
+          "dir": "SSE",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 42,
+          "dir": "SSE",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 41,
+          "dir": "S",
+          "mph": 9.2
+        },
+        {
+          "hours_ago": 40,
+          "dir": "S",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 39,
+          "dir": "S",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 38,
+          "dir": "S",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 37,
+          "dir": "S",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 36,
+          "dir": "SSW",
+          "mph": 9.2
+        },
+        {
+          "hours_ago": 35,
+          "dir": "S",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 34,
+          "dir": "SSW",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 33,
+          "dir": "SSW",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 32,
+          "dir": "S",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 31,
+          "dir": "S",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 30,
+          "dir": "S",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 29,
+          "dir": "S",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 28,
+          "dir": "SSW",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 27,
+          "dir": "SSW",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 26,
+          "dir": "W",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 25,
+          "dir": "SW",
+          "mph": 3.4
+        },
+        {
+          "hours_ago": 24,
+          "dir": "NW",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 23,
+          "dir": "NW",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 22,
+          "dir": "NNW",
+          "mph": 4.6
+        },
+        {
+          "hours_ago": 21,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 20,
+          "dir": "NE",
+          "mph": 4.6
+        },
+        {
+          "hours_ago": 19,
+          "dir": "NE",
+          "mph": 5.8
+        },
+        {
+          "hours_ago": 18,
+          "dir": "E",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 17,
+          "dir": "NE",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 16,
+          "dir": "E",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 15,
+          "dir": "NE",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 14,
+          "dir": "E",
+          "mph": 4.7
+        },
+        {
+          "hours_ago": 13,
+          "dir": "N",
+          "mph": 0.0
+        },
+        {
+          "hours_ago": 12,
+          "dir": "E",
+          "mph": 5.7
+        },
+        {
+          "hours_ago": 11,
+          "dir": "ENE",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 10,
+          "dir": "ENE",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 9,
+          "dir": "ENE",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 8,
+          "dir": "ENE",
+          "mph": 11.4
+        },
+        {
+          "hours_ago": 7,
+          "dir": "E",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 6,
+          "dir": "E",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 5,
+          "dir": "E",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 4,
+          "dir": "ESE",
+          "mph": 12.8
+        },
+        {
+          "hours_ago": 3,
+          "dir": "SE",
           "mph": 10.4
+        },
+        {
+          "hours_ago": 2,
+          "dir": "SE",
+          "mph": 10.4
+        },
+        {
+          "hours_ago": 1,
+          "dir": "SE",
+          "mph": 8.1
+        }
+      ],
+      "label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
+      "lat": 43.77483,
+      "lon": -87.84897
+    },
+    "kww": {
+      "available": true,
+      "observed_at_utc": "2026-12-04T14:00:00+00:00",
+      "current_wind_dir": "ESE",
+      "current_wind_mph": 16.8,
+      "actual_hours_covered": 72,
+      "hourly": [
+        {
+          "hours_ago": 72,
+          "dir": "S",
+          "mph": 8.3
+        },
+        {
+          "hours_ago": 70,
+          "dir": "SSW",
+          "mph": 8.9
+        },
+        {
+          "hours_ago": 69,
+          "dir": "SSW",
+          "mph": 5.4
+        },
+        {
+          "hours_ago": 68,
+          "dir": "S",
+          "mph": 14.8
+        },
+        {
+          "hours_ago": 67,
+          "dir": "S",
+          "mph": 13.2
+        },
+        {
+          "hours_ago": 64,
+          "dir": "S",
+          "mph": 15.4
+        },
+        {
+          "hours_ago": 63,
+          "dir": "S",
+          "mph": 15.2
+        },
+        {
+          "hours_ago": 62,
+          "dir": "S",
+          "mph": 15.0
+        },
+        {
+          "hours_ago": 61,
+          "dir": "S",
+          "mph": 10.5
+        },
+        {
+          "hours_ago": 60,
+          "dir": "SW",
+          "mph": 6.7
+        },
+        {
+          "hours_ago": 59,
+          "dir": "WSW",
+          "mph": 6.3
+        },
+        {
+          "hours_ago": 58,
+          "dir": "SW",
+          "mph": 7.2
+        },
+        {
+          "hours_ago": 57,
+          "dir": "SW",
+          "mph": 8.5
+        },
+        {
+          "hours_ago": 56,
+          "dir": "SSW",
+          "mph": 6.7
+        },
+        {
+          "hours_ago": 55,
+          "dir": "SSW",
+          "mph": 9.4
+        },
+        {
+          "hours_ago": 54,
+          "dir": "SSW",
+          "mph": 7.8
+        },
+        {
+          "hours_ago": 53,
+          "dir": "SSW",
+          "mph": 6.3
+        },
+        {
+          "hours_ago": 52,
+          "dir": "SSW",
+          "mph": 5.6
+        },
+        {
+          "hours_ago": 51,
+          "dir": "WSW",
+          "mph": 1.3
+        },
+        {
+          "hours_ago": 50,
+          "dir": "SW",
+          "mph": 4.7
+        },
+        {
+          "hours_ago": 49,
+          "dir": "S",
+          "mph": 9.2
+        },
+        {
+          "hours_ago": 48,
+          "dir": "S",
+          "mph": 9.4
+        },
+        {
+          "hours_ago": 47,
+          "dir": "S",
+          "mph": 10.5
+        },
+        {
+          "hours_ago": 46,
+          "dir": "S",
+          "mph": 9.8
+        },
+        {
+          "hours_ago": 45,
+          "dir": "S",
+          "mph": 12.5
+        },
+        {
+          "hours_ago": 44,
+          "dir": "SSE",
+          "mph": 16.1
+        },
+        {
+          "hours_ago": 43,
+          "dir": "S",
+          "mph": 11.2
+        },
+        {
+          "hours_ago": 42,
+          "dir": "S",
+          "mph": 13.4
+        },
+        {
+          "hours_ago": 41,
+          "dir": "S",
+          "mph": 12.3
+        },
+        {
+          "hours_ago": 40,
+          "dir": "S",
+          "mph": 9.2
+        },
+        {
+          "hours_ago": 39,
+          "dir": "S",
+          "mph": 10.5
+        },
+        {
+          "hours_ago": 38,
+          "dir": "S",
+          "mph": 9.6
+        },
+        {
+          "hours_ago": 37,
+          "dir": "S",
+          "mph": 12.5
+        },
+        {
+          "hours_ago": 36,
+          "dir": "S",
+          "mph": 9.4
+        },
+        {
+          "hours_ago": 35,
+          "dir": "SSW",
+          "mph": 9.4
+        },
+        {
+          "hours_ago": 34,
+          "dir": "SSW",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 33,
+          "dir": "S",
+          "mph": 4.3
+        },
+        {
+          "hours_ago": 32,
+          "dir": "SSW",
+          "mph": 2.9
+        },
+        {
+          "hours_ago": 31,
+          "dir": "SSW",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 30,
+          "dir": "WSW",
+          "mph": 3.8
+        },
+        {
+          "hours_ago": 29,
+          "dir": "NNW",
+          "mph": 1.1
+        },
+        {
+          "hours_ago": 28,
+          "dir": "WNW",
+          "mph": 1.3
+        },
+        {
+          "hours_ago": 27,
+          "dir": "WNW",
+          "mph": 3.1
+        },
+        {
+          "hours_ago": 26,
+          "dir": "W",
+          "mph": 2.0
+        },
+        {
+          "hours_ago": 23,
+          "dir": "NW",
+          "mph": 6.5
+        },
+        {
+          "hours_ago": 22,
+          "dir": "NNE",
+          "mph": 2.9
+        },
+        {
+          "hours_ago": 21,
+          "dir": "NE",
+          "mph": 4.3
+        },
+        {
+          "hours_ago": 20,
+          "dir": "ENE",
+          "mph": 2.2
+        },
+        {
+          "hours_ago": 19,
+          "dir": "NE",
+          "mph": 2.5
+        },
+        {
+          "hours_ago": 18,
+          "dir": "NE",
+          "mph": 5.4
+        },
+        {
+          "hours_ago": 17,
+          "dir": "NNE",
+          "mph": 7.2
+        },
+        {
+          "hours_ago": 15,
+          "dir": "NE",
+          "mph": 5.1
+        },
+        {
+          "hours_ago": 14,
+          "dir": "NE",
+          "mph": 10.3
+        },
+        {
+          "hours_ago": 13,
+          "dir": "ENE",
+          "mph": 11.0
+        },
+        {
+          "hours_ago": 12,
+          "dir": "ENE",
+          "mph": 12.3
+        },
+        {
+          "hours_ago": 11,
+          "dir": "ENE",
+          "mph": 15.7
+        },
+        {
+          "hours_ago": 10,
+          "dir": "NE",
+          "mph": 14.1
+        },
+        {
+          "hours_ago": 9,
+          "dir": "NE",
+          "mph": 15.4
+        },
+        {
+          "hours_ago": 8,
+          "dir": "ENE",
+          "mph": 13.9
+        },
+        {
+          "hours_ago": 7,
+          "dir": "ENE",
+          "mph": 16.6
+        },
+        {
+          "hours_ago": 6,
+          "dir": "ENE",
+          "mph": 11.6
+        },
+        {
+          "hours_ago": 5,
+          "dir": "E",
+          "mph": 13.6
+        },
+        {
+          "hours_ago": 4,
+          "dir": "E",
+          "mph": 15.0
+        },
+        {
+          "hours_ago": 3,
+          "dir": "ESE",
+          "mph": 14.5
+        },
+        {
+          "hours_ago": 2,
+          "dir": "ESE",
+          "mph": 13.9
+        },
+        {
+          "hours_ago": 1,
+          "dir": "ESE",
+          "mph": 16.8
+        }
+      ],
+      "label": "Kewaunee MET station (nearest continuously-reporting wind station)",
+      "lat": 44.465,
+      "lon": -87.49572
+    },
+    "KSUE": {
+      "available": true,
+      "observed_at_utc": "2026-12-04T14:20:00+00:00",
+      "current_wind_dir": "SE",
+      "current_wind_mph": 13.8,
+      "actual_hours_covered": 72,
+      "hourly": [
+        {
+          "hours_ago": 72,
+          "dir": "SSW",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 71,
+          "dir": "SSW",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 70,
+          "dir": "S",
+          "mph": 10.4
+        },
+        {
+          "hours_ago": 69,
+          "dir": "SW",
+          "mph": 11.5
         },
         {
           "hours_ago": 68,
@@ -1859,23 +1879,23 @@
         },
         {
           "hours_ago": 67,
-          "dir": "SW",
+          "dir": "SSW",
           "mph": 11.5
         },
         {
           "hours_ago": 66,
-          "dir": "SSW",
-          "mph": 11.5
-        },
-        {
-          "hours_ago": 65,
           "dir": "S",
           "mph": 11.5
         },
         {
-          "hours_ago": 64,
+          "hours_ago": 65,
           "dir": "SSW",
           "mph": 12.8
+        },
+        {
+          "hours_ago": 64,
+          "dir": "S",
+          "mph": 8.1
         },
         {
           "hours_ago": 63,
@@ -1885,22 +1905,22 @@
         {
           "hours_ago": 62,
           "dir": "S",
-          "mph": 8.1
+          "mph": 6.9
         },
         {
           "hours_ago": 61,
           "dir": "S",
-          "mph": 6.9
+          "mph": 8.1
         },
         {
           "hours_ago": 60,
-          "dir": "S",
+          "dir": "SSW",
           "mph": 8.1
         },
         {
           "hours_ago": 59,
-          "dir": "SSW",
-          "mph": 8.1
+          "dir": "SW",
+          "mph": 9.2
         },
         {
           "hours_ago": 58,
@@ -1910,12 +1930,12 @@
         {
           "hours_ago": 57,
           "dir": "SW",
-          "mph": 9.2
+          "mph": 8.1
         },
         {
           "hours_ago": 56,
-          "dir": "SW",
-          "mph": 8.1
+          "dir": "SSW",
+          "mph": 6.9
         },
         {
           "hours_ago": 55,
@@ -1935,37 +1955,37 @@
         {
           "hours_ago": 52,
           "dir": "SSW",
-          "mph": 6.9
+          "mph": 5.8
         },
         {
           "hours_ago": 51,
           "dir": "SSW",
-          "mph": 5.8
+          "mph": 5.7
         },
         {
           "hours_ago": 50,
           "dir": "SSW",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 49,
-          "dir": "SSW",
           "mph": 6.9
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "S",
+          "mph": 8.1
+        },
+        {
+          "hours_ago": 48,
+          "dir": "SSW",
           "mph": 8.1
         },
         {
           "hours_ago": 47,
           "dir": "SSW",
-          "mph": 8.1
+          "mph": 9.2
         },
         {
           "hours_ago": 46,
           "dir": "SSW",
-          "mph": 9.2
+          "mph": 11.5
         },
         {
           "hours_ago": 45,
@@ -1974,8 +1994,8 @@
         },
         {
           "hours_ago": 44,
-          "dir": "SSW",
-          "mph": 11.5
+          "dir": "S",
+          "mph": 9.2
         },
         {
           "hours_ago": 43,
@@ -1990,27 +2010,27 @@
         {
           "hours_ago": 41,
           "dir": "S",
-          "mph": 9.2
+          "mph": 10.4
         },
         {
           "hours_ago": 40,
           "dir": "S",
-          "mph": 10.4
+          "mph": 9.2
         },
         {
           "hours_ago": 39,
           "dir": "S",
-          "mph": 9.2
+          "mph": 10.3
         },
         {
           "hours_ago": 38,
           "dir": "S",
-          "mph": 10.3
+          "mph": 10.4
         },
         {
           "hours_ago": 37,
           "dir": "S",
-          "mph": 10.4
+          "mph": 9.2
         },
         {
           "hours_ago": 36,
@@ -2020,27 +2040,27 @@
         {
           "hours_ago": 35,
           "dir": "S",
-          "mph": 9.2
+          "mph": 13.8
         },
         {
           "hours_ago": 34,
-          "dir": "S",
-          "mph": 13.8
+          "dir": "SSW",
+          "mph": 6.9
         },
         {
           "hours_ago": 33,
           "dir": "SSW",
-          "mph": 6.9
+          "mph": 8.1
         },
         {
           "hours_ago": 32,
           "dir": "SSW",
-          "mph": 8.1
+          "mph": 6.9
         },
         {
           "hours_ago": 31,
           "dir": "SSW",
-          "mph": 6.9
+          "mph": 5.7
         },
         {
           "hours_ago": 30,
@@ -2049,13 +2069,13 @@
         },
         {
           "hours_ago": 29,
-          "dir": "SSW",
-          "mph": 5.7
+          "dir": "SW",
+          "mph": 4.6
         },
         {
           "hours_ago": 28,
-          "dir": "SW",
-          "mph": 4.6
+          "dir": "W",
+          "mph": 6.9
         },
         {
           "hours_ago": 27,
@@ -2065,12 +2085,12 @@
         {
           "hours_ago": 26,
           "dir": "W",
-          "mph": 6.9
+          "mph": 8.1
         },
         {
           "hours_ago": 25,
           "dir": "W",
-          "mph": 8.1
+          "mph": 5.7
         },
         {
           "hours_ago": 24,
@@ -2084,118 +2104,113 @@
         },
         {
           "hours_ago": 22,
-          "dir": "W",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 21,
           "dir": "NNW",
           "mph": 4.6
         },
         {
-          "hours_ago": 20,
+          "hours_ago": 21,
           "dir": "N",
           "mph": 4.7
         },
         {
-          "hours_ago": 19,
+          "hours_ago": 20,
           "dir": "NNW",
           "mph": 4.6
         },
         {
-          "hours_ago": 18,
+          "hours_ago": 19,
           "dir": "N",
           "mph": 3.4
         },
         {
-          "hours_ago": 17,
+          "hours_ago": 18,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 16,
+          "hours_ago": 17,
           "dir": "E",
           "mph": 5.7
         },
         {
-          "hours_ago": 15,
+          "hours_ago": 16,
           "dir": "ESE",
           "mph": 3.4
         },
         {
-          "hours_ago": 14,
+          "hours_ago": 15,
           "dir": "ESE",
           "mph": 5.7
         },
         {
-          "hours_ago": 13,
+          "hours_ago": 14,
           "dir": "E",
           "mph": 5.8
         },
         {
-          "hours_ago": 12,
+          "hours_ago": 13,
           "dir": "E",
           "mph": 8.1
         },
         {
-          "hours_ago": 11,
+          "hours_ago": 12,
           "dir": "E",
           "mph": 10.4
+        },
+        {
+          "hours_ago": 11,
+          "dir": "ENE",
+          "mph": 9.2
         },
         {
           "hours_ago": 10,
           "dir": "ENE",
-          "mph": 9.2
+          "mph": 8.1
         },
         {
           "hours_ago": 9,
-          "dir": "ENE",
-          "mph": 8.1
+          "dir": "E",
+          "mph": 9.2
         },
         {
           "hours_ago": 8,
           "dir": "E",
-          "mph": 9.2
+          "mph": 8.1
         },
         {
           "hours_ago": 7,
           "dir": "E",
-          "mph": 8.1
+          "mph": 9.2
         },
         {
           "hours_ago": 6,
           "dir": "E",
-          "mph": 9.2
+          "mph": 10.3
         },
         {
           "hours_ago": 5,
           "dir": "E",
-          "mph": 10.3
+          "mph": 8.1
         },
         {
           "hours_ago": 4,
           "dir": "E",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 3,
-          "dir": "E",
           "mph": 9.2
         },
         {
-          "hours_ago": 2,
+          "hours_ago": 3,
           "dir": "ESE",
           "mph": 10.4
         },
         {
-          "hours_ago": 1,
+          "hours_ago": 2,
           "dir": "ESE",
           "mph": 9.2
         },
         {
-          "hours_ago": 0,
+          "hours_ago": 1,
           "dir": "SE",
-          "mph": 11.5
+          "mph": 13.9
         }
       ],
       "label": "Door County Cherryland Airport, Sturgeon Bay (nearest continuously-reporting wind station)",
@@ -2227,12 +2242,12 @@
     "available": true,
     "model": "NOAA Lake Michigan\u2013Huron Operational Forecast System (LMHOFS)",
     "source_tier": "MODELED",
-    "run_time_utc": "2026-12-04T06:00:00+00:00",
-    "run_age_hours": 8.1,
+    "run_time_utc": "2026-12-04T12:00:00+00:00",
+    "run_age_hours": 3.1,
     "stale": false,
     "disclose_age": false,
     "mesh_node_count": 90806,
-    "history_run_time_utc": "2026-12-01T06:00:00+00:00",
+    "history_run_time_utc": "2026-12-01T12:00:00+00:00",
     "history_window_hours": 72.0,
     "history_match": "exact",
     "history_error": null,
@@ -2240,86 +2255,86 @@
       "sheboygan": {
         "available": true,
         "node": 20022,
-        "water_temp_f": 44.6,
+        "water_temp_f": 45.0,
         "node_lat": 43.7488,
         "node_lon": -87.6952,
         "distance_mi": 0.02,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 41.4,
+        "water_temp_72h_ago_f": 41.8,
         "water_change_72h_f": 3.2
       },
       "manitowoc": {
         "available": true,
         "node": 21438,
-        "water_temp_f": 42.6,
+        "water_temp_f": 43.4,
         "node_lat": 44.0915,
         "node_lon": -87.6437,
         "distance_mi": 0.01,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 42.2,
-        "water_change_72h_f": 0.4
+        "water_temp_72h_ago_f": 41.5,
+        "water_change_72h_f": 1.9
       },
       "two_rivers": {
         "available": true,
         "node": 23983,
-        "water_temp_f": 43.1,
+        "water_temp_f": 44.1,
         "node_lat": 44.1444,
         "node_lon": -87.5623,
         "distance_mi": 0.25,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 43.1,
-        "water_change_72h_f": 0.0
+        "water_temp_72h_ago_f": 43.0,
+        "water_change_72h_f": 1.1
       },
       "kewaunee": {
         "available": true,
         "node": 28542,
-        "water_temp_f": 42.3,
+        "water_temp_f": 43.4,
         "node_lat": 44.4582,
         "node_lon": -87.4939,
         "distance_mi": 0.07,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 39.6,
-        "water_change_72h_f": 2.7
+        "water_temp_72h_ago_f": 38.7,
+        "water_change_72h_f": 4.7
       },
       "algoma": {
         "available": true,
         "node": 28904,
-        "water_temp_f": 42.7,
+        "water_temp_f": 43.6,
         "node_lat": 44.6061,
         "node_lon": -87.4329,
         "distance_mi": 0.16,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 40.5,
-        "water_change_72h_f": 2.2
+        "water_temp_72h_ago_f": 40.0,
+        "water_change_72h_f": 3.6
       },
       "sturgeon_bay": {
         "available": true,
         "node": 31190,
-        "water_temp_f": 42.7,
+        "water_temp_f": 42.9,
         "node_lat": 44.7921,
         "node_lon": -87.3127,
         "distance_mi": 0.15,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 39.4,
-        "water_change_72h_f": 3.3
+        "water_temp_72h_ago_f": 38.7,
+        "water_change_72h_f": 4.2
       },
       "port_washington": {
         "available": true,
         "node": 17831,
-        "water_temp_f": 45.8,
+        "water_temp_f": 46.4,
         "node_lat": 43.3854,
         "node_lon": -87.8618,
         "distance_mi": 0.11,
         "position_verified": true,
         "error": null,
-        "water_temp_72h_ago_f": 44.9,
-        "water_change_72h_f": 0.9
+        "water_temp_72h_ago_f": 43.4,
+        "water_change_72h_f": 3.0
       },
       "open_lake_45210": {
         "available": true,
@@ -2339,7 +2354,7 @@
   "piers": {
     "two_rivers": {
       "name": "Two Rivers / Neshotah",
-      "score": 58,
+      "score": 57,
       "band": {
         "label": "Fair",
         "tone": "gold"
@@ -2363,13 +2378,13 @@
           "source_name": "Manitowoc Airport",
           "explain": {
             "state": "recent_onshore_shift",
-            "hours": 73,
-            "window_hours": 73,
-            "ends_hours_ago": 0,
+            "hours": 72,
+            "window_hours": 72,
+            "ends_hours_ago": 1,
             "calm_hours": 5,
-            "calm_share_pct": 6.8,
-            "avg_component": 0.378,
-            "recent_component": -0.705,
+            "calm_share_pct": 6.9,
+            "avg_component": 0.376,
+            "recent_component": -0.719,
             "onshore_shift": true,
             "top_dirs": [
               "S",
@@ -2384,7 +2399,7 @@
         },
         {
           "label": "Water Temperature",
-          "score": 57,
+          "score": 56,
           "weight": 30,
           "source": "MODELED",
           "source_name": null,
@@ -2423,7 +2438,7 @@
         "lon": -87.56568
       },
       "headline": {
-        "water_temp_f": 43.1,
+        "water_temp_f": 44.1,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 23983",
@@ -2431,20 +2446,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
-        "water_change_72h_f": 0.0,
+        "water_change_72h_f": 1.1,
         "wind": {
-          "dir": "ESE",
-          "mph": 12.7,
+          "dir": "SE",
+          "mph": 13.8,
           "mph_low": null,
           "mph_high": null,
           "source": "ESTIMATED",
           "source_name": "Manitowoc Airport",
-          "observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "age_hours": 0.3,
+          "observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "age_hours": 0.8,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Manitowoc Airport",
@@ -2460,7 +2475,7 @@
           "own_station_label": "Neshotah Park Met Station (GLOS Seagull, ~0.6 mi from the Two Rivers pier \u2014 wind only, replaces KMTW/Manitowoc Airport as of v21)",
           "own_station_available": true,
           "own_station_observed_at_utc": "2026-12-03T23:40:00+00:00",
-          "own_station_age_hours": 14.5,
+          "own_station_age_hours": 15.5,
           "own_station_is_supplying": false,
           "fallback_after_hours": 12
         },
@@ -2480,7 +2495,7 @@
     },
     "manitowoc": {
       "name": "Manitowoc",
-      "score": 47,
+      "score": 46,
       "band": {
         "label": "Slow",
         "tone": "warn"
@@ -2502,13 +2517,13 @@
           "source_name": null,
           "explain": {
             "state": "recent_onshore_shift",
-            "hours": 73,
-            "window_hours": 73,
-            "ends_hours_ago": 0,
+            "hours": 72,
+            "window_hours": 72,
+            "ends_hours_ago": 1,
             "calm_hours": 5,
-            "calm_share_pct": 6.8,
-            "avg_component": 0.378,
-            "recent_component": -0.705,
+            "calm_share_pct": 6.9,
+            "avg_component": 0.376,
+            "recent_component": -0.719,
             "onshore_shift": true,
             "top_dirs": [
               "S",
@@ -2523,7 +2538,7 @@
         },
         {
           "label": "Water Temperature",
-          "score": 55,
+          "score": 53,
           "weight": 30,
           "source": "MODELED",
           "source_name": null,
@@ -2562,7 +2577,7 @@
         "lon": -87.64382
       },
       "headline": {
-        "water_temp_f": 42.6,
+        "water_temp_f": 43.4,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 21438",
@@ -2570,20 +2585,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
-        "water_change_72h_f": 0.4,
+        "water_change_72h_f": 1.9,
         "wind": {
-          "dir": "ESE",
-          "mph": 12.7,
+          "dir": "SE",
+          "mph": 13.8,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "age_hours": 0.3,
+          "observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "age_hours": 0.8,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Manitowoc Airport",
@@ -2598,8 +2613,8 @@
           "own_station_key": "mtw",
           "own_station_label": "Manitowoc Airport",
           "own_station_available": true,
-          "own_station_observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "own_station_age_hours": 0.3,
+          "own_station_observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "own_station_age_hours": 0.8,
           "own_station_is_supplying": true,
           "fallback_after_hours": 12
         },
@@ -2619,7 +2634,7 @@
     },
     "sheboygan": {
       "name": "Sheboygan",
-      "score": 49,
+      "score": 47,
       "band": {
         "label": "Slow",
         "tone": "warn"
@@ -2641,13 +2656,13 @@
           "source_name": null,
           "explain": {
             "state": "recent_onshore_shift",
-            "hours": 73,
-            "window_hours": 73,
-            "ends_hours_ago": 0,
+            "hours": 72,
+            "window_hours": 72,
+            "ends_hours_ago": 1,
             "calm_hours": 10,
-            "calm_share_pct": 13.7,
-            "avg_component": 0.31,
-            "recent_component": -0.657,
+            "calm_share_pct": 13.9,
+            "avg_component": 0.307,
+            "recent_component": -0.712,
             "onshore_shift": true,
             "top_dirs": [
               "S",
@@ -2662,7 +2677,7 @@
         },
         {
           "label": "Water Temperature",
-          "score": 53,
+          "score": 54,
           "weight": 30,
           "source": "MODELED",
           "source_name": null,
@@ -2672,13 +2687,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 38,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -2701,7 +2716,7 @@
         "lon": -87.69491
       },
       "headline": {
-        "water_temp_f": 44.6,
+        "water_temp_f": 45.0,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 20022",
@@ -2709,20 +2724,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 3.2,
         "wind": {
           "dir": "SE",
-          "mph": 9.2,
+          "mph": 11.5,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "age_hours": 0.3,
+          "observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "age_hours": 0.8,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
@@ -2737,28 +2752,28 @@
           "own_station_key": "KSBM",
           "own_station_label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
           "own_station_available": true,
-          "own_station_observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "own_station_age_hours": 0.3,
+          "own_station_observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "own_station_age_hours": 0.8,
           "own_station_is_supplying": true,
           "fallback_after_hours": 12
         },
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "at_pier",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 5.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Sheboygan to Port Washington WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
-        "pressure_hpa": 1011.9,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
+        "pressure_hpa": 1011.4,
         "pressure_tendency_3h_hpa": null
       }
     },
     "kewaunee": {
       "name": "Kewaunee",
-      "score": 45,
+      "score": 44,
       "band": {
         "label": "Slow",
         "tone": "warn"
@@ -2774,7 +2789,7 @@
       "factors": [
         {
           "label": "Wind / Upwelling",
-          "score": 41,
+          "score": 40,
           "weight": 30,
           "source": "LIVE",
           "source_name": null,
@@ -2785,8 +2800,8 @@
             "ends_hours_ago": 1,
             "calm_hours": 0,
             "calm_share_pct": 0.0,
-            "avg_component": 0.348,
-            "recent_component": -0.924,
+            "avg_component": 0.325,
+            "recent_component": -0.885,
             "onshore_shift": true,
             "top_dirs": [
               "S",
@@ -2840,7 +2855,7 @@
         "lon": -87.493085
       },
       "headline": {
-        "water_temp_f": 42.3,
+        "water_temp_f": 43.4,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 28542",
@@ -2848,20 +2863,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
-        "water_change_72h_f": 2.7,
+        "water_change_72h_f": 4.7,
         "wind": {
           "dir": "ESE",
-          "mph": 15.9,
+          "mph": 16.8,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-04T12:48:00+00:00",
-          "age_hours": 1.4,
+          "observed_at_utc": "2026-12-04T14:00:00+00:00",
+          "age_hours": 1.1,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Kewaunee MET station (nearest continuously-reporting wind station)",
@@ -2876,8 +2891,8 @@
           "own_station_key": "kww",
           "own_station_label": "Kewaunee MET station (nearest continuously-reporting wind station)",
           "own_station_available": true,
-          "own_station_observed_at_utc": "2026-12-04T12:48:00+00:00",
-          "own_station_age_hours": 1.4,
+          "own_station_observed_at_utc": "2026-12-04T14:00:00+00:00",
+          "own_station_age_hours": 1.1,
           "own_station_is_supplying": true,
           "fallback_after_hours": 12
         },
@@ -2915,7 +2930,7 @@
       "factors": [
         {
           "label": "Wind / Upwelling",
-          "score": 41,
+          "score": 40,
           "weight": 30,
           "source": "ESTIMATED",
           "source_name": "Kewaunee",
@@ -2926,8 +2941,8 @@
             "ends_hours_ago": 1,
             "calm_hours": 0,
             "calm_share_pct": 0.0,
-            "avg_component": 0.348,
-            "recent_component": -0.924,
+            "avg_component": 0.325,
+            "recent_component": -0.885,
             "onshore_shift": true,
             "top_dirs": [
               "S",
@@ -2981,7 +2996,7 @@
         "lon": -87.433597
       },
       "headline": {
-        "water_temp_f": 42.7,
+        "water_temp_f": 43.6,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 28904",
@@ -2989,20 +3004,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
-        "water_change_72h_f": 2.2,
+        "water_change_72h_f": 3.6,
         "wind": {
           "dir": "ESE",
-          "mph": 15.9,
+          "mph": 16.8,
           "mph_low": null,
           "mph_high": null,
           "source": "ESTIMATED",
           "source_name": "Kewaunee",
-          "observed_at_utc": "2026-12-04T12:48:00+00:00",
-          "age_hours": 1.4,
+          "observed_at_utc": "2026-12-04T14:00:00+00:00",
+          "age_hours": 1.1,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Kewaunee MET station (nearest continuously-reporting wind station)",
@@ -3054,19 +3069,19 @@
       "factors": [
         {
           "label": "Wind / Upwelling",
-          "score": 46,
+          "score": 45,
           "weight": 30,
           "source": "LIVE",
           "source_name": null,
           "explain": {
             "state": "recent_onshore_shift",
-            "hours": 73,
-            "window_hours": 73,
-            "ends_hours_ago": 0,
+            "hours": 72,
+            "window_hours": 72,
+            "ends_hours_ago": 1,
             "calm_hours": 1,
             "calm_share_pct": 1.4,
-            "avg_component": 0.462,
-            "recent_component": -0.852,
+            "avg_component": 0.455,
+            "recent_component": -0.84,
             "onshore_shift": true,
             "top_dirs": [
               "SSW",
@@ -3081,7 +3096,7 @@
         },
         {
           "label": "Water Temperature",
-          "score": 49,
+          "score": 48,
           "weight": 30,
           "source": "MODELED",
           "source_name": null,
@@ -3120,7 +3135,7 @@
         "lon": -87.309627
       },
       "headline": {
-        "water_temp_f": 42.7,
+        "water_temp_f": 42.9,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 31190",
@@ -3128,20 +3143,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
-        "water_change_72h_f": 3.3,
+        "water_change_72h_f": 4.2,
         "wind": {
           "dir": "SE",
-          "mph": 11.5,
+          "mph": 13.8,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "age_hours": 0.3,
+          "observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "age_hours": 0.8,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Door County Cherryland Airport, Sturgeon Bay (nearest continuously-reporting wind station)",
@@ -3177,7 +3192,7 @@
     },
     "port_washington": {
       "name": "Port Washington",
-      "score": 49,
+      "score": 48,
       "band": {
         "label": "Slow",
         "tone": "warn"
@@ -3201,13 +3216,13 @@
           "source_name": "Sheboygan Airport",
           "explain": {
             "state": "recent_onshore_shift",
-            "hours": 73,
-            "window_hours": 73,
-            "ends_hours_ago": 0,
+            "hours": 72,
+            "window_hours": 72,
+            "ends_hours_ago": 1,
             "calm_hours": 10,
-            "calm_share_pct": 13.7,
-            "avg_component": 0.31,
-            "recent_component": -0.657,
+            "calm_share_pct": 13.9,
+            "avg_component": 0.307,
+            "recent_component": -0.712,
             "onshore_shift": true,
             "top_dirs": [
               "S",
@@ -3222,7 +3237,7 @@
         },
         {
           "label": "Water Temperature",
-          "score": 61,
+          "score": 58,
           "weight": 30,
           "source": "MODELED",
           "source_name": null,
@@ -3261,7 +3276,7 @@
         "lon": -87.85965
       },
       "headline": {
-        "water_temp_f": 45.8,
+        "water_temp_f": 46.4,
         "water_temp_source": "MODELED",
         "water_temp_from": null,
         "water_temp_station_label": "nearshore model \u2014 grid node 17831",
@@ -3269,20 +3284,20 @@
         "water_temp_tier": "Modeled",
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
-        "water_temp_model_run_utc": "2026-12-04T06:00:00+00:00",
-        "water_temp_model_age_hours": 8.1,
+        "water_temp_model_run_utc": "2026-12-04T12:00:00+00:00",
+        "water_temp_model_age_hours": 3.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
-        "water_change_72h_f": 0.9,
+        "water_change_72h_f": 3.0,
         "wind": {
           "dir": "SE",
-          "mph": 9.2,
+          "mph": 11.5,
           "mph_low": null,
           "mph_high": null,
           "source": "ESTIMATED",
           "source_name": "Sheboygan Airport",
-          "observed_at_utc": "2026-12-04T13:50:00+00:00",
-          "age_hours": 0.3,
+          "observed_at_utc": "2026-12-04T14:20:00+00:00",
+          "age_hours": 0.8,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
@@ -3326,9 +3341,9 @@
     "buoy_temp_f": 50.9,
     "buoy_distance_mi": 26.37,
     "model_open_lake_temp_f": 48.9,
-    "nearshore_temp_f": 43.1,
+    "nearshore_temp_f": 44.1,
     "nearshore_pier": "Two Rivers / Neshotah",
-    "gap_f": 7.8,
+    "gap_f": 6.8,
     "note": "Open-lake and nearshore water are not the same water. This is the difference between a reading taken at the pier and one taken in deep water offshore."
   }
 }
