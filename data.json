@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T21:05:15.367262+00:00",
+  "generated_at_utc": "2026-12-23T22:05:31.390971+00:00",
   "stations": {
     "tr1": {
       "available": true,
@@ -37,15 +37,15 @@
     },
     "SGNW3": {
       "available": true,
-      "observed_at_utc": "2026-12-23T20:40:00+00:00",
+      "observed_at_utc": "2026-12-23T21:30:00+00:00",
       "wind_dir": "SSE",
       "wind_mph": 26.4,
-      "gust_mph": 30.0,
+      "gust_mph": 32.2,
       "wave_ft": null,
       "water_temp_f": null,
       "water_change_24h_f": null,
       "water_change_72h_f": null,
-      "pressure_hpa": 989.9,
+      "pressure_hpa": 989.6,
       "pressure_tendency_3h_hpa": null,
       "label": "Sheboygan, WI shore station (NDBC SGNW3)",
       "lat": 43.749,
@@ -74,33 +74,68 @@
     "trz": {
       "label": "Two Rivers to Sheboygan WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "LATE THIS AFTERNOON",
+        "wind_dir": "SE",
+        "wind_mph_low": 17.3,
+        "wind_mph_high": 28.8,
+        "wave_ft_low": 6.0,
+        "wave_ft_high": 10.0,
+        "detailed_text": "SE wind 15 to 25 kts. Waves 6 to 10 ft. Patchy fog. light rain.",
+        "upcoming": [
+          {
+            "period_name": "TONIGHT",
+            "wind_dir": "SE",
+            "wind_mph_low": 17.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SE wind 15 to 25 kts veering SW to 30 kts with gale force gusts to around 40 kts, then increasing to gales to 35 kts with gale force gusts to around 40 kts after midnight. Waves 8 to 12 ft. Patchy fog in the evening. light rain in the evening, then a chance of flurries and a slight chance of light rain after midnight."
+          },
+          {
+            "period_name": "THURSDAY",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SW gales to 35 kts with gale force gusts to around 40 kts. Waves 8 to 12 ft. A chance of flurries in the afternoon."
+          },
+          {
+            "period_name": "THURSDAY NIGHT",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 4.0,
+            "wave_ft_high": 7.0,
+            "detailed_text": "W gales to 35 kts. Waves 4 to 7 ft. Mostly cloudy."
+          }
+        ]
       },
       "alert": {
         "active": true,
-        "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
+        "headline": "Small Craft Advisory issued December 23 at 3:49PM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
         "event": "Small Craft Advisory",
         "severity": "Minor",
-        "effective_utc": "2026-12-23T10:08:00-06:00",
-        "expires_utc": "2026-12-23T18:15:00-06:00"
+        "effective_utc": "2026-12-23T15:49:00-06:00",
+        "expires_utc": "2026-12-24T00:00:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
+          "headline": "Small Craft Advisory issued December 23 at 3:49PM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
           "event": "Small Craft Advisory",
           "severity": "Minor",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         },
         {
-          "headline": "Gale Warning issued December 23 at 10:08AM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
+          "headline": "Gale Warning issued December 23 at 3:49PM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
           "event": "Gale Warning",
           "severity": "Moderate",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         }
       ],
       "beach_hazard": {
@@ -110,33 +145,68 @@
     "mtz": {
       "label": "Two Rivers to Sheboygan WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "LATE THIS AFTERNOON",
+        "wind_dir": "SE",
+        "wind_mph_low": 17.3,
+        "wind_mph_high": 28.8,
+        "wave_ft_low": 6.0,
+        "wave_ft_high": 10.0,
+        "detailed_text": "SE wind 15 to 25 kts. Waves 6 to 10 ft. Patchy fog. light rain.",
+        "upcoming": [
+          {
+            "period_name": "TONIGHT",
+            "wind_dir": "SE",
+            "wind_mph_low": 17.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SE wind 15 to 25 kts veering SW to 30 kts with gale force gusts to around 40 kts, then increasing to gales to 35 kts with gale force gusts to around 40 kts after midnight. Waves 8 to 12 ft. Patchy fog in the evening. light rain in the evening, then a chance of flurries and a slight chance of light rain after midnight."
+          },
+          {
+            "period_name": "THURSDAY",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SW gales to 35 kts with gale force gusts to around 40 kts. Waves 8 to 12 ft. A chance of flurries in the afternoon."
+          },
+          {
+            "period_name": "THURSDAY NIGHT",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 4.0,
+            "wave_ft_high": 7.0,
+            "detailed_text": "W gales to 35 kts. Waves 4 to 7 ft. Mostly cloudy."
+          }
+        ]
       },
       "alert": {
         "active": true,
-        "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
+        "headline": "Small Craft Advisory issued December 23 at 3:49PM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
         "event": "Small Craft Advisory",
         "severity": "Minor",
-        "effective_utc": "2026-12-23T10:08:00-06:00",
-        "expires_utc": "2026-12-23T18:15:00-06:00"
+        "effective_utc": "2026-12-23T15:49:00-06:00",
+        "expires_utc": "2026-12-24T00:00:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
+          "headline": "Small Craft Advisory issued December 23 at 3:49PM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
           "event": "Small Craft Advisory",
           "severity": "Minor",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         },
         {
-          "headline": "Gale Warning issued December 23 at 10:08AM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
+          "headline": "Gale Warning issued December 23 at 3:49PM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
           "event": "Gale Warning",
           "severity": "Moderate",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         }
       ],
       "beach_hazard": {
@@ -146,30 +216,65 @@
     "LMZ643": {
       "label": "Sheboygan to Port Washington WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "TONIGHT",
+        "wind_dir": "S",
+        "wind_mph_low": 17.3,
+        "wind_mph_high": 40.3,
+        "wave_ft_low": 7.0,
+        "wave_ft_high": 9.0,
+        "detailed_text": "South wind up to 30 knots becoming southwest 15 to 25 knots late in the evening, then rising to up to 30 knots after midnight rising to gales to 35 knots early in the morning. Rain showers and slight chance of thunderstorms through around midnight, then chance of snow showers and slight chance of showers after midnight. Waves 7 to 9 feet subsiding to 5 to 7 feet after midnight.",
+        "upcoming": [
+          {
+            "period_name": "THURSDAY",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 5.0,
+            "wave_ft_high": 7.0,
+            "detailed_text": "Southwest gales to 35 knots veering west late in the afternoon. Chance of snow showers in the morning, then slight chance of snow showers in the afternoon. Waves 5 to 7 feet."
+          },
+          {
+            "period_name": "THURSDAY NIGHT",
+            "wind_dir": null,
+            "wind_mph_low": 34.5,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 4.0,
+            "wave_ft_high": 6.0,
+            "detailed_text": "West gales to 35 knots easing to up to 30 knots in the late evening and overnight. Mostly cloudy. Waves 4 to 6 feet."
+          },
+          {
+            "period_name": "FRIDAY",
+            "wind_dir": "W",
+            "wind_mph_low": 17.3,
+            "wind_mph_high": 34.5,
+            "wave_ft_low": 3.0,
+            "wave_ft_high": 5.0,
+            "detailed_text": "West wind up to 30 knots easing to 15 to 25 knots early in the afternoon, then backing southwest late in the afternoon. Sunny. Waves 3 to 5 feet subsiding to 3 to 4 feet in the late morning and afternoon. Wave heights are for ice free areas."
+          }
+        ]
       },
       "alert": {
         "active": true,
-        "headline": "Gale Warning issued December 23 at 2:24PM CST until December 24 at 10:00PM CST by NWS Milwaukee/Sullivan WI",
-        "event": "Gale Warning",
-        "severity": "Moderate",
+        "headline": "Small Craft Advisory issued December 23 at 2:24PM CST until December 24 at 12:00AM CST by NWS Milwaukee/Sullivan WI",
+        "event": "Small Craft Advisory",
+        "severity": "Minor",
         "effective_utc": "2026-12-23T14:24:00-06:00",
         "expires_utc": "2026-12-23T22:30:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Gale Warning issued December 23 at 2:24PM CST until December 24 at 10:00PM CST by NWS Milwaukee/Sullivan WI",
-          "event": "Gale Warning",
-          "severity": "Moderate",
+          "headline": "Small Craft Advisory issued December 23 at 2:24PM CST until December 24 at 12:00AM CST by NWS Milwaukee/Sullivan WI",
+          "event": "Small Craft Advisory",
+          "severity": "Minor",
           "effective_utc": "2026-12-23T14:24:00-06:00",
           "expires_utc": "2026-12-23T22:30:00-06:00",
           "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, west winds 20 to 30 kt with gusts up to 40 kt and\nwaves 4 to 6 ft expected.\n\n* WHERE...Nearshore Waters from Sheboygan to Winthrop Harbor IL.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to 10 PM\nCST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         },
         {
-          "headline": "Small Craft Advisory issued December 23 at 2:24PM CST until December 24 at 12:00AM CST by NWS Milwaukee/Sullivan WI",
-          "event": "Small Craft Advisory",
-          "severity": "Minor",
+          "headline": "Gale Warning issued December 23 at 2:24PM CST until December 24 at 10:00PM CST by NWS Milwaukee/Sullivan WI",
+          "event": "Gale Warning",
+          "severity": "Moderate",
           "effective_utc": "2026-12-23T14:24:00-06:00",
           "expires_utc": "2026-12-23T22:30:00-06:00",
           "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, west winds 20 to 30 kt with gusts up to 40 kt and\nwaves 4 to 6 ft expected.\n\n* WHERE...Nearshore Waters from Sheboygan to Winthrop Harbor IL.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to 10 PM\nCST Thursday.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
@@ -182,8 +287,43 @@
     "LMZ644": {
       "label": "Port Washington to North Point Light WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "TONIGHT",
+        "wind_dir": "S",
+        "wind_mph_low": 17.3,
+        "wind_mph_high": 40.3,
+        "wave_ft_low": 7.0,
+        "wave_ft_high": 9.0,
+        "detailed_text": "South wind 15 to 25 knots veering southwest late in the evening, then rising to up to 30 knots after midnight rising to gales to 35 knots early in the morning. Rain showers, slight chance of thunderstorms and snow showers through around midnight, then chance of snow showers, slight chance of showers and light freezing rain after midnight. Waves 7 to 9 feet subsiding to 5 to 7 feet late in the evening, then subsiding to 4 to 6 feet after midnight.",
+        "upcoming": [
+          {
+            "period_name": "THURSDAY",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 4.0,
+            "wave_ft_high": 6.0,
+            "detailed_text": "Southwest gales to 35 knots veering west late in the afternoon. Chance of snow showers in the morning, then slight chance of snow showers in the afternoon. Waves 4 to 6 feet."
+          },
+          {
+            "period_name": "THURSDAY NIGHT",
+            "wind_dir": null,
+            "wind_mph_low": 34.5,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 3.0,
+            "wave_ft_high": 5.0,
+            "detailed_text": "West gales to 35 knots easing to up to 30 knots in the late evening and overnight. Mostly cloudy. Waves 3 to 5 feet subsiding to 3 to 4 feet after midnight."
+          },
+          {
+            "period_name": "FRIDAY",
+            "wind_dir": "W",
+            "wind_mph_low": 17.3,
+            "wind_mph_high": 34.5,
+            "wave_ft_low": 3.0,
+            "wave_ft_high": 4.0,
+            "detailed_text": "West wind up to 30 knots easing to 15 to 25 knots late in the morning, then becoming west 15 to 25 knots early in the afternoon backing southwest late in the afternoon. Sunny. Waves 3 to 4 feet. Wave heights are for ice free areas."
+          }
+        ]
       },
       "alert": {
         "active": true,
@@ -218,33 +358,68 @@
     "kwz": {
       "label": "Sturgeon Bay to Two Rivers WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "LATE THIS AFTERNOON",
+        "wind_dir": "SE",
+        "wind_mph_low": 17.3,
+        "wind_mph_high": 28.8,
+        "wave_ft_low": 6.0,
+        "wave_ft_high": 10.0,
+        "detailed_text": "SE wind 15 to 25 kts. Waves 6 to 10 ft. Patchy fog. light rain.",
+        "upcoming": [
+          {
+            "period_name": "TONIGHT",
+            "wind_dir": "SE",
+            "wind_mph_low": 17.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SE wind 15 to 25 kts veering SW to 30 kts with gale force gusts to around 40 kts, then increasing to gales to 35 kts with gale force gusts to around 40 kts after midnight. Waves 8 to 12 ft. Patchy fog in the evening. light rain in the evening, then a chance of flurries and a slight chance of light rain after midnight."
+          },
+          {
+            "period_name": "THURSDAY",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SW gales to 35 kts with gale force gusts to around 40 kts. Waves 8 to 12 ft. A chance of flurries in the afternoon."
+          },
+          {
+            "period_name": "THURSDAY NIGHT",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 4.0,
+            "wave_ft_high": 7.0,
+            "detailed_text": "W gales to 35 kts. Waves 4 to 7 ft. Mostly cloudy."
+          }
+        ]
       },
       "alert": {
         "active": true,
-        "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
-        "event": "Small Craft Advisory",
-        "severity": "Minor",
-        "effective_utc": "2026-12-23T10:08:00-06:00",
-        "expires_utc": "2026-12-23T18:15:00-06:00"
+        "headline": "Gale Warning issued December 23 at 3:49PM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
+        "event": "Gale Warning",
+        "severity": "Moderate",
+        "effective_utc": "2026-12-23T15:49:00-06:00",
+        "expires_utc": "2026-12-24T00:00:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
-          "event": "Small Craft Advisory",
-          "severity": "Minor",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
-        },
-        {
-          "headline": "Gale Warning issued December 23 at 10:08AM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
+          "headline": "Gale Warning issued December 23 at 3:49PM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
           "event": "Gale Warning",
           "severity": "Moderate",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+        },
+        {
+          "headline": "Small Craft Advisory issued December 23 at 3:49PM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
+          "event": "Small Craft Advisory",
+          "severity": "Minor",
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         }
       ],
       "beach_hazard": {
@@ -254,33 +429,68 @@
     "algz": {
       "label": "Sturgeon Bay to Two Rivers WI",
       "forecast": {
-        "available": false,
-        "error": "The read operation timed out"
+        "available": true,
+        "period_name": "LATE THIS AFTERNOON",
+        "wind_dir": "SE",
+        "wind_mph_low": 17.3,
+        "wind_mph_high": 28.8,
+        "wave_ft_low": 6.0,
+        "wave_ft_high": 10.0,
+        "detailed_text": "SE wind 15 to 25 kts. Waves 6 to 10 ft. Patchy fog. light rain.",
+        "upcoming": [
+          {
+            "period_name": "TONIGHT",
+            "wind_dir": "SE",
+            "wind_mph_low": 17.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SE wind 15 to 25 kts veering SW to 30 kts with gale force gusts to around 40 kts, then increasing to gales to 35 kts with gale force gusts to around 40 kts after midnight. Waves 8 to 12 ft. Patchy fog in the evening. light rain in the evening, then a chance of flurries and a slight chance of light rain after midnight."
+          },
+          {
+            "period_name": "THURSDAY",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 46.0,
+            "wave_ft_low": 8.0,
+            "wave_ft_high": 12.0,
+            "detailed_text": "SW gales to 35 kts with gale force gusts to around 40 kts. Waves 8 to 12 ft. A chance of flurries in the afternoon."
+          },
+          {
+            "period_name": "THURSDAY NIGHT",
+            "wind_dir": null,
+            "wind_mph_low": 40.3,
+            "wind_mph_high": 40.3,
+            "wave_ft_low": 4.0,
+            "wave_ft_high": 7.0,
+            "detailed_text": "W gales to 35 kts. Waves 4 to 7 ft. Mostly cloudy."
+          }
+        ]
       },
       "alert": {
         "active": true,
-        "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
-        "event": "Small Craft Advisory",
-        "severity": "Minor",
-        "effective_utc": "2026-12-23T10:08:00-06:00",
-        "expires_utc": "2026-12-23T18:15:00-06:00"
+        "headline": "Gale Warning issued December 23 at 3:49PM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
+        "event": "Gale Warning",
+        "severity": "Moderate",
+        "effective_utc": "2026-12-23T15:49:00-06:00",
+        "expires_utc": "2026-12-24T00:00:00-06:00"
       },
       "alerts": [
         {
-          "headline": "Small Craft Advisory issued December 23 at 10:08AM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
-          "event": "Small Craft Advisory",
-          "severity": "Minor",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
-        },
-        {
-          "headline": "Gale Warning issued December 23 at 10:08AM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
+          "headline": "Gale Warning issued December 23 at 3:49PM CST until December 25 at 12:00AM CST by NWS Green Bay WI",
           "event": "Gale Warning",
           "severity": "Moderate",
-          "effective_utc": "2026-12-23T10:08:00-06:00",
-          "expires_utc": "2026-12-23T18:15:00-06:00",
-          "description": "* WHAT...For the Small Craft Advisory, southeast winds 15 to 25\nkt with gusts up to 30 kt and waves 7 to 10 ft. For the Gale\nWarning, southwest winds 25 to 35 kt with gusts up to 40 kt\nand waves 6 to 11 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
+        },
+        {
+          "headline": "Small Craft Advisory issued December 23 at 3:49PM CST until December 24 at 12:00AM CST by NWS Green Bay WI",
+          "event": "Small Craft Advisory",
+          "severity": "Minor",
+          "effective_utc": "2026-12-23T15:49:00-06:00",
+          "expires_utc": "2026-12-24T00:00:00-06:00",
+          "description": "* WHAT...For the Small Craft Advisory, south winds 15 to 25 kt\nwith gusts up to 30 kt and waves 6 to 9 ft. For the Gale\nWarning, southwest winds 20 to 30 kt with gusts up to 40 kt\nand waves 7 to 10 ft expected.\n\n* WHERE...Lake Michigan nearshore waters from Washington Island\nto Sheboygan.\n\n* WHEN...For the Small Craft Advisory, until midnight CST\ntonight. For the Gale Warning, from midnight tonight to\nmidnight CST Thursday night.\n\n* IMPACTS...Strong winds will cause hazardous waves which could\ncapsize or damage vessels and reduce visibility."
         }
       ],
       "beach_hazard": {
@@ -291,15 +501,15 @@
   "station_history": {
     "mtw": {
       "available": true,
-      "observed_at_utc": "2026-12-23T20:20:00+00:00",
+      "observed_at_utc": "2026-12-23T21:15:00+00:00",
       "current_wind_dir": "SSE",
-      "current_wind_mph": 11.5,
-      "actual_hours_covered": 72,
+      "current_wind_mph": 17.3,
+      "actual_hours_covered": 71,
       "hourly": [
         {
           "hours_ago": 72,
           "dir": "W",
-          "mph": 11.4
+          "mph": 13.8
         },
         {
           "hours_ago": 71,
@@ -309,62 +519,62 @@
         {
           "hours_ago": 70,
           "dir": "W",
-          "mph": 13.8
+          "mph": 9.2
         },
         {
           "hours_ago": 69,
           "dir": "W",
-          "mph": 9.2
+          "mph": 13.9
         },
         {
           "hours_ago": 68,
           "dir": "W",
-          "mph": 13.9
-        },
-        {
-          "hours_ago": 67,
-          "dir": "W",
           "mph": 15.0
         },
         {
-          "hours_ago": 66,
+          "hours_ago": 67,
           "dir": "WNW",
           "mph": 13.9
+        },
+        {
+          "hours_ago": 66,
+          "dir": "W",
+          "mph": 10.4
         },
         {
           "hours_ago": 65,
           "dir": "W",
-          "mph": 10.4
+          "mph": 16.1
         },
         {
           "hours_ago": 64,
-          "dir": "W",
-          "mph": 16.1
+          "dir": "WNW",
+          "mph": 12.7
         },
         {
           "hours_ago": 63,
           "dir": "WNW",
-          "mph": 10.3
-        },
-        {
-          "hours_ago": 62,
-          "dir": "WNW",
           "mph": 10.4
         },
         {
-          "hours_ago": 61,
+          "hours_ago": 62,
           "dir": "W",
           "mph": 6.9
         },
         {
-          "hours_ago": 60,
+          "hours_ago": 61,
           "dir": "WSW",
           "mph": 5.8
         },
         {
-          "hours_ago": 59,
+          "hours_ago": 60,
           "dir": "W",
           "mph": 8.1
+        },
+        {
+          "hours_ago": 59,
+          "dir": "W",
+          "mph": 9.2
         },
         {
           "hours_ago": 58,
@@ -379,197 +589,197 @@
         {
           "hours_ago": 56,
           "dir": "W",
-          "mph": 9.2
+          "mph": 8.1
         },
         {
           "hours_ago": 55,
           "dir": "W",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 54,
-          "dir": "W",
           "mph": 9.2
         },
         {
-          "hours_ago": 53,
+          "hours_ago": 54,
           "dir": "WNW",
           "mph": 5.7
         },
         {
-          "hours_ago": 52,
+          "hours_ago": 53,
           "dir": "N",
           "mph": 4.6
         },
         {
-          "hours_ago": 51,
+          "hours_ago": 52,
           "dir": "W",
           "mph": 5.7
         },
         {
-          "hours_ago": 50,
+          "hours_ago": 51,
           "dir": "W",
           "mph": 4.6
         },
         {
-          "hours_ago": 49,
+          "hours_ago": 50,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "S",
           "mph": 4.6
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "S",
           "mph": 6.9
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "SSW",
           "mph": 6.9
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "SE",
           "mph": 8.1
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "SE",
           "mph": 10.4
         },
         {
-          "hours_ago": 43,
+          "hours_ago": 44,
           "dir": "SE",
           "mph": 12.8
         },
         {
-          "hours_ago": 42,
+          "hours_ago": 43,
           "dir": "SE",
           "mph": 15.0
+        },
+        {
+          "hours_ago": 42,
+          "dir": "SE",
+          "mph": 13.9
         },
         {
           "hours_ago": 41,
           "dir": "SE",
-          "mph": 13.9
+          "mph": 15.0
         },
         {
           "hours_ago": 40,
           "dir": "SE",
-          "mph": 15.0
+          "mph": 12.7
         },
         {
           "hours_ago": 39,
           "dir": "SE",
-          "mph": 13.9
+          "mph": 13.8
         },
         {
           "hours_ago": 38,
           "dir": "SE",
-          "mph": 13.8
+          "mph": 17.3
         },
         {
           "hours_ago": 37,
           "dir": "SE",
-          "mph": 17.3
+          "mph": 16.1
         },
         {
           "hours_ago": 36,
-          "dir": "SE",
+          "dir": "SSE",
           "mph": 16.1
         },
         {
           "hours_ago": 35,
           "dir": "SSE",
-          "mph": 16.1
+          "mph": 19.7
         },
         {
           "hours_ago": 34,
           "dir": "SSE",
-          "mph": 19.7
-        },
-        {
-          "hours_ago": 33,
-          "dir": "SSE",
           "mph": 17.3
         },
         {
-          "hours_ago": 32,
+          "hours_ago": 33,
           "dir": "SE",
           "mph": 17.2
         },
         {
-          "hours_ago": 31,
+          "hours_ago": 32,
           "dir": "SSE",
           "mph": 13.8
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "SE",
           "mph": 15.0
         },
         {
-          "hours_ago": 29,
+          "hours_ago": 30,
           "dir": "SSE",
           "mph": 9.2
         },
         {
-          "hours_ago": 28,
+          "hours_ago": 29,
           "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 27,
+          "hours_ago": 28,
           "dir": "S",
           "mph": 13.8
         },
         {
-          "hours_ago": 26,
+          "hours_ago": 27,
           "dir": "S",
           "mph": 12.8
         },
         {
-          "hours_ago": 25,
+          "hours_ago": 26,
           "dir": "S",
           "mph": 15.0
         },
         {
-          "hours_ago": 24,
+          "hours_ago": 25,
           "dir": "S",
           "mph": 12.7
         },
         {
-          "hours_ago": 23,
+          "hours_ago": 24,
           "dir": "S",
           "mph": 11.5
         },
         {
-          "hours_ago": 22,
+          "hours_ago": 23,
           "dir": "S",
           "mph": 4.6
         },
         {
-          "hours_ago": 21,
+          "hours_ago": 22,
           "dir": "S",
           "mph": 6.9
         },
         {
-          "hours_ago": 20,
+          "hours_ago": 21,
           "dir": "S",
           "mph": 11.5
         },
         {
-          "hours_ago": 19,
+          "hours_ago": 20,
           "dir": "S",
           "mph": 10.3
         },
         {
-          "hours_ago": 18,
+          "hours_ago": 19,
           "dir": "S",
           "mph": 8.1
+        },
+        {
+          "hours_ago": 18,
+          "dir": "S",
+          "mph": 11.4
         },
         {
           "hours_ago": 17,
@@ -579,82 +789,82 @@
         {
           "hours_ago": 16,
           "dir": "S",
-          "mph": 11.4
+          "mph": 10.4
         },
         {
           "hours_ago": 15,
           "dir": "S",
-          "mph": 10.4
+          "mph": 13.8
         },
         {
           "hours_ago": 14,
           "dir": "S",
-          "mph": 13.8
+          "mph": 9.2
         },
         {
           "hours_ago": 13,
-          "dir": "S",
-          "mph": 9.2
+          "dir": "SSE",
+          "mph": 11.4
         },
         {
           "hours_ago": 12,
           "dir": "SSE",
-          "mph": 11.4
+          "mph": 11.5
         },
         {
           "hours_ago": 11,
           "dir": "SSE",
-          "mph": 11.5
+          "mph": 12.7
         },
         {
           "hours_ago": 10,
           "dir": "SSE",
-          "mph": 12.7
+          "mph": 13.8
         },
         {
           "hours_ago": 9,
           "dir": "SSE",
-          "mph": 13.8
-        },
-        {
-          "hours_ago": 8,
-          "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 7,
+          "hours_ago": 8,
           "dir": "SE",
           "mph": 11.4
         },
         {
-          "hours_ago": 6,
+          "hours_ago": 7,
           "dir": "SSE",
           "mph": 13.8
         },
         {
-          "hours_ago": 5,
+          "hours_ago": 6,
           "dir": "SSE",
           "mph": 12.7
         },
         {
-          "hours_ago": 4,
+          "hours_ago": 5,
           "dir": "SE",
           "mph": 16.1
         },
         {
-          "hours_ago": 3,
+          "hours_ago": 4,
           "dir": "SE",
           "mph": 19.6
         },
         {
-          "hours_ago": 2,
+          "hours_ago": 3,
           "dir": "SSE",
           "mph": 17.2
         },
         {
-          "hours_ago": 1,
+          "hours_ago": 2,
           "dir": "SSE",
           "mph": 12.7
+        },
+        {
+          "hours_ago": 1,
+          "dir": "SSE",
+          "mph": 15.0
         }
       ],
       "label": "Manitowoc Airport",
@@ -666,47 +876,47 @@
       "observed_at_utc": "2026-12-22T23:40:00+00:00",
       "current_wind_dir": "S",
       "current_wind_mph": 9.7,
-      "actual_hours_covered": 51,
+      "actual_hours_covered": 50,
       "hourly": [
         {
           "hours_ago": 72,
           "dir": "SSW",
-          "mph": 4.1
+          "mph": 2.9
         },
         {
           "hours_ago": 71,
           "dir": "SSW",
-          "mph": 2.9
+          "mph": 2.3
         },
         {
           "hours_ago": 70,
           "dir": "SSW",
-          "mph": 2.3
+          "mph": 3.2
         },
         {
           "hours_ago": 69,
           "dir": "SSW",
-          "mph": 3.2
+          "mph": 1.7
         },
         {
           "hours_ago": 68,
           "dir": "SSW",
-          "mph": 1.7
-        },
-        {
-          "hours_ago": 67,
-          "dir": "SSW",
           "mph": 2.5
         },
         {
-          "hours_ago": 66,
+          "hours_ago": 67,
           "dir": "S",
           "mph": 2.2
         },
         {
-          "hours_ago": 65,
+          "hours_ago": 66,
           "dir": "SSW",
           "mph": 3.7
+        },
+        {
+          "hours_ago": 65,
+          "dir": "SSW",
+          "mph": 2.6
         },
         {
           "hours_ago": 64,
@@ -716,215 +926,210 @@
         {
           "hours_ago": 63,
           "dir": "SSW",
-          "mph": 2.6
+          "mph": 2.5
         },
         {
           "hours_ago": 62,
           "dir": "SSW",
-          "mph": 2.5
+          "mph": 2.6
         },
         {
           "hours_ago": 61,
           "dir": "SSW",
-          "mph": 2.6
+          "mph": 2.9
         },
         {
           "hours_ago": 60,
           "dir": "SSW",
-          "mph": 2.9
+          "mph": 1.5
         },
         {
           "hours_ago": 59,
           "dir": "SSW",
-          "mph": 1.5
+          "mph": 1.8
         },
         {
           "hours_ago": 58,
           "dir": "SSW",
-          "mph": 1.8
+          "mph": 2.7
         },
         {
           "hours_ago": 57,
           "dir": "SSW",
-          "mph": 2.7
+          "mph": 2.9
         },
         {
           "hours_ago": 56,
           "dir": "SSW",
-          "mph": 2.9
+          "mph": 3.2
         },
         {
           "hours_ago": 55,
           "dir": "SSW",
-          "mph": 3.2
+          "mph": 2.1
         },
         {
           "hours_ago": 54,
           "dir": "SSW",
-          "mph": 2.1
+          "mph": 3.3
         },
         {
           "hours_ago": 53,
           "dir": "SSW",
-          "mph": 3.3
+          "mph": 1.4
         },
         {
           "hours_ago": 52,
           "dir": "SSW",
-          "mph": 1.4
+          "mph": 1.5
         },
         {
           "hours_ago": 51,
           "dir": "SSW",
-          "mph": 1.5
-        },
-        {
-          "hours_ago": 50,
-          "dir": "SSW",
           "mph": 2.8
         },
         {
-          "hours_ago": 49,
+          "hours_ago": 50,
           "dir": "S",
           "mph": 2.7
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "NE",
           "mph": 3.4
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "ESE",
           "mph": 4.8
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "E",
           "mph": 8.2
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "E",
           "mph": 11.6
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "ESE",
           "mph": 16.0
         },
         {
-          "hours_ago": 43,
+          "hours_ago": 44,
           "dir": "ESE",
           "mph": 17.9
         },
         {
-          "hours_ago": 42,
+          "hours_ago": 43,
           "dir": "E",
           "mph": 18.6
         },
         {
-          "hours_ago": 41,
+          "hours_ago": 42,
           "dir": "E",
           "mph": 16.8
         },
         {
-          "hours_ago": 40,
+          "hours_ago": 41,
           "dir": "E",
           "mph": 20.5
         },
         {
-          "hours_ago": 39,
+          "hours_ago": 40,
           "dir": "E",
           "mph": 19.0
         },
         {
-          "hours_ago": 38,
+          "hours_ago": 39,
           "dir": "E",
           "mph": 21.0
         },
         {
-          "hours_ago": 37,
+          "hours_ago": 38,
           "dir": "E",
           "mph": 20.1
         },
         {
-          "hours_ago": 36,
+          "hours_ago": 37,
           "dir": "ESE",
           "mph": 19.0
         },
         {
-          "hours_ago": 35,
+          "hours_ago": 36,
           "dir": "ESE",
           "mph": 22.2
         },
         {
-          "hours_ago": 34,
+          "hours_ago": 35,
           "dir": "ESE",
           "mph": 19.8
         },
         {
-          "hours_ago": 33,
+          "hours_ago": 34,
           "dir": "ESE",
           "mph": 17.2
         },
         {
-          "hours_ago": 32,
+          "hours_ago": 33,
           "dir": "ESE",
           "mph": 13.0
         },
         {
-          "hours_ago": 31,
+          "hours_ago": 32,
           "dir": "ESE",
           "mph": 7.7
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "SE",
           "mph": 10.3
         },
         {
-          "hours_ago": 29,
+          "hours_ago": 30,
           "dir": "SSE",
           "mph": 14.2
         },
         {
-          "hours_ago": 28,
+          "hours_ago": 29,
           "dir": "SSE",
           "mph": 14.0
         },
         {
-          "hours_ago": 27,
+          "hours_ago": 28,
           "dir": "SE",
           "mph": 12.8
         },
         {
-          "hours_ago": 26,
+          "hours_ago": 27,
           "dir": "SE",
           "mph": 11.0
         },
         {
-          "hours_ago": 25,
+          "hours_ago": 26,
           "dir": "SE",
           "mph": 13.0
         },
         {
-          "hours_ago": 24,
+          "hours_ago": 25,
           "dir": "SSE",
           "mph": 13.2
         },
         {
-          "hours_ago": 23,
+          "hours_ago": 24,
           "dir": "SSE",
           "mph": 13.4
         },
         {
-          "hours_ago": 22,
+          "hours_ago": 23,
           "dir": "SSE",
           "mph": 12.0
         },
         {
-          "hours_ago": 21,
+          "hours_ago": 22,
           "dir": "S",
           "mph": 9.7
         }
@@ -941,30 +1146,30 @@
     },
     "KSBM": {
       "available": true,
-      "observed_at_utc": "2026-12-23T20:20:00+00:00",
+      "observed_at_utc": "2026-12-23T21:15:00+00:00",
       "current_wind_dir": "S",
-      "current_wind_mph": 16.1,
-      "actual_hours_covered": 72,
+      "current_wind_mph": 15.0,
+      "actual_hours_covered": 71,
       "hourly": [
         {
           "hours_ago": 72,
-          "dir": "WNW",
-          "mph": 11.4
-        },
-        {
-          "hours_ago": 71,
           "dir": "W",
           "mph": 9.2
         },
         {
-          "hours_ago": 70,
+          "hours_ago": 71,
           "dir": "W",
           "mph": 6.9
         },
         {
-          "hours_ago": 69,
+          "hours_ago": 70,
           "dir": "WNW",
           "mph": 8.1
+        },
+        {
+          "hours_ago": 69,
+          "dir": "WNW",
+          "mph": 9.2
         },
         {
           "hours_ago": 68,
@@ -979,7 +1184,7 @@
         {
           "hours_ago": 66,
           "dir": "WNW",
-          "mph": 9.2
+          "mph": 5.7
         },
         {
           "hours_ago": 65,
@@ -988,123 +1193,123 @@
         },
         {
           "hours_ago": 64,
-          "dir": "WNW",
-          "mph": 5.7
-        },
-        {
-          "hours_ago": 63,
           "dir": "W",
           "mph": 6.9
         },
         {
-          "hours_ago": 62,
+          "hours_ago": 63,
           "dir": "WNW",
           "mph": 4.6
         },
         {
-          "hours_ago": 61,
+          "hours_ago": 62,
           "dir": "W",
+          "mph": 6.9
+        },
+        {
+          "hours_ago": 61,
+          "dir": "WSW",
           "mph": 6.9
         },
         {
           "hours_ago": 60,
-          "dir": "WSW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 59,
           "dir": "WNW",
           "mph": 5.7
         },
         {
-          "hours_ago": 58,
+          "hours_ago": 59,
           "dir": "W",
           "mph": 8.1
+        },
+        {
+          "hours_ago": 58,
+          "dir": "WNW",
+          "mph": 6.9
         },
         {
           "hours_ago": 57,
           "dir": "WNW",
-          "mph": 6.9
-        },
-        {
-          "hours_ago": 56,
-          "dir": "WNW",
           "mph": 8.1
         },
         {
-          "hours_ago": 55,
+          "hours_ago": 56,
           "dir": "W",
           "mph": 8.1
         },
         {
-          "hours_ago": 54,
+          "hours_ago": 55,
           "dir": "WNW",
           "mph": 5.7
         },
         {
-          "hours_ago": 53,
+          "hours_ago": 54,
           "dir": "NW",
           "mph": 4.6
         },
         {
-          "hours_ago": 52,
+          "hours_ago": 53,
           "dir": "WSW",
           "mph": 3.4
         },
         {
-          "hours_ago": 51,
+          "hours_ago": 52,
           "dir": "NW",
           "mph": 3.4
         },
         {
-          "hours_ago": 50,
+          "hours_ago": 51,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 49,
+          "hours_ago": 50,
           "dir": "NE",
           "mph": 4.6
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "ESE",
           "mph": 3.4
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "N",
           "mph": 0.0
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "ESE",
           "mph": 4.6
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "SE",
           "mph": 8.1
         },
         {
-          "hours_ago": 43,
+          "hours_ago": 44,
           "dir": "SE",
           "mph": 6.9
         },
         {
-          "hours_ago": 42,
+          "hours_ago": 43,
           "dir": "ESE",
           "mph": 9.2
         },
         {
-          "hours_ago": 41,
+          "hours_ago": 42,
           "dir": "SE",
           "mph": 11.4
+        },
+        {
+          "hours_ago": 41,
+          "dir": "SE",
+          "mph": 10.4
         },
         {
           "hours_ago": 40,
@@ -1114,82 +1319,82 @@
         {
           "hours_ago": 39,
           "dir": "SE",
-          "mph": 10.4
+          "mph": 11.5
         },
         {
           "hours_ago": 38,
           "dir": "SE",
-          "mph": 11.5
+          "mph": 12.7
         },
         {
           "hours_ago": 37,
-          "dir": "SE",
+          "dir": "SSE",
           "mph": 12.7
         },
         {
           "hours_ago": 36,
           "dir": "SSE",
-          "mph": 12.7
+          "mph": 13.8
         },
         {
           "hours_ago": 35,
-          "dir": "SSE",
+          "dir": "S",
           "mph": 13.8
         },
         {
           "hours_ago": 34,
           "dir": "S",
-          "mph": 13.8
+          "mph": 9.2
         },
         {
           "hours_ago": 33,
           "dir": "S",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 32,
-          "dir": "S",
           "mph": 8.1
         },
         {
-          "hours_ago": 31,
+          "hours_ago": 32,
           "dir": "SSE",
           "mph": 10.4
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "SSE",
+          "mph": 9.2
+        },
+        {
+          "hours_ago": 30,
+          "dir": "S",
           "mph": 9.2
         },
         {
           "hours_ago": 29,
           "dir": "S",
-          "mph": 9.2
+          "mph": 12.8
         },
         {
           "hours_ago": 28,
           "dir": "S",
-          "mph": 12.8
+          "mph": 9.2
         },
         {
           "hours_ago": 27,
           "dir": "S",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 26,
-          "dir": "S",
           "mph": 11.5
         },
         {
-          "hours_ago": 25,
+          "hours_ago": 26,
           "dir": "SSE",
           "mph": 11.5
         },
         {
-          "hours_ago": 24,
+          "hours_ago": 25,
           "dir": "S",
           "mph": 8.1
+        },
+        {
+          "hours_ago": 24,
+          "dir": "S",
+          "mph": 11.5
         },
         {
           "hours_ago": 23,
@@ -1199,27 +1404,27 @@
         {
           "hours_ago": 22,
           "dir": "S",
-          "mph": 11.5
+          "mph": 10.4
         },
         {
           "hours_ago": 21,
           "dir": "S",
-          "mph": 10.4
+          "mph": 13.8
         },
         {
           "hours_ago": 20,
           "dir": "S",
-          "mph": 13.8
+          "mph": 11.4
         },
         {
           "hours_ago": 19,
           "dir": "S",
-          "mph": 11.4
+          "mph": 10.4
         },
         {
           "hours_ago": 18,
           "dir": "S",
-          "mph": 10.4
+          "mph": 11.4
         },
         {
           "hours_ago": 17,
@@ -1229,82 +1434,82 @@
         {
           "hours_ago": 16,
           "dir": "S",
-          "mph": 11.4
+          "mph": 8.1
         },
         {
           "hours_ago": 15,
           "dir": "S",
-          "mph": 8.1
-        },
-        {
-          "hours_ago": 14,
-          "dir": "S",
           "mph": 9.2
         },
         {
-          "hours_ago": 13,
+          "hours_ago": 14,
           "dir": "SSE",
           "mph": 5.7
         },
         {
-          "hours_ago": 12,
+          "hours_ago": 13,
           "dir": "SSE",
           "mph": 9.2
         },
         {
-          "hours_ago": 11,
+          "hours_ago": 12,
           "dir": "SSE",
           "mph": 10.4
+        },
+        {
+          "hours_ago": 11,
+          "dir": "SSE",
+          "mph": 11.5
         },
         {
           "hours_ago": 10,
           "dir": "SSE",
-          "mph": 11.5
+          "mph": 10.4
         },
         {
           "hours_ago": 9,
           "dir": "SSE",
-          "mph": 10.4
+          "mph": 6.9
         },
         {
           "hours_ago": 8,
           "dir": "SSE",
-          "mph": 6.9
+          "mph": 12.8
         },
         {
           "hours_ago": 7,
           "dir": "SSE",
-          "mph": 12.8
+          "mph": 11.5
         },
         {
           "hours_ago": 6,
           "dir": "SSE",
-          "mph": 11.5
+          "mph": 15.0
         },
         {
           "hours_ago": 5,
           "dir": "SSE",
-          "mph": 15.0
+          "mph": 13.8
         },
         {
           "hours_ago": 4,
           "dir": "SSE",
-          "mph": 13.8
+          "mph": 12.8
         },
         {
           "hours_ago": 3,
           "dir": "SSE",
-          "mph": 12.8
+          "mph": 13.9
         },
         {
           "hours_ago": 2,
-          "dir": "SSE",
+          "dir": "S",
           "mph": 13.9
         },
         {
           "hours_ago": 1,
           "dir": "S",
-          "mph": 13.9
+          "mph": 13.8
         }
       ],
       "label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
@@ -1313,25 +1518,25 @@
     },
     "kww": {
       "available": true,
-      "observed_at_utc": "2026-12-23T20:00:00+00:00",
+      "observed_at_utc": "2026-12-23T20:48:00+00:00",
       "current_wind_dir": "SSE",
-      "current_wind_mph": 20.8,
+      "current_wind_mph": 17.9,
       "actual_hours_covered": 72,
       "hourly": [
         {
           "hours_ago": 72,
-          "dir": "WNW",
-          "mph": 8.7
-        },
-        {
-          "hours_ago": 71,
           "dir": "W",
           "mph": 6.9
         },
         {
-          "hours_ago": 70,
+          "hours_ago": 71,
           "dir": "W",
           "mph": 9.2
+        },
+        {
+          "hours_ago": 70,
+          "dir": "WNW",
+          "mph": 7.6
         },
         {
           "hours_ago": 69,
@@ -1341,7 +1546,7 @@
         {
           "hours_ago": 68,
           "dir": "WNW",
-          "mph": 7.6
+          "mph": 9.4
         },
         {
           "hours_ago": 67,
@@ -1351,32 +1556,32 @@
         {
           "hours_ago": 66,
           "dir": "WNW",
-          "mph": 9.4
+          "mph": 8.9
         },
         {
           "hours_ago": 65,
           "dir": "WNW",
-          "mph": 8.9
-        },
-        {
-          "hours_ago": 64,
-          "dir": "WNW",
           "mph": 10.7
         },
         {
-          "hours_ago": 63,
+          "hours_ago": 64,
           "dir": "W",
           "mph": 8.1
         },
         {
-          "hours_ago": 62,
+          "hours_ago": 63,
           "dir": "WNW",
           "mph": 7.6
         },
         {
-          "hours_ago": 61,
+          "hours_ago": 62,
           "dir": "WNW",
           "mph": 9.8
+        },
+        {
+          "hours_ago": 61,
+          "dir": "WNW",
+          "mph": 9.2
         },
         {
           "hours_ago": 60,
@@ -1385,18 +1590,18 @@
         },
         {
           "hours_ago": 59,
-          "dir": "WNW",
-          "mph": 9.2
-        },
-        {
-          "hours_ago": 58,
           "dir": "W",
           "mph": 8.7
         },
         {
-          "hours_ago": 57,
+          "hours_ago": 58,
           "dir": "WNW",
           "mph": 8.9
+        },
+        {
+          "hours_ago": 57,
+          "dir": "WNW",
+          "mph": 8.3
         },
         {
           "hours_ago": 56,
@@ -1405,258 +1610,258 @@
         },
         {
           "hours_ago": 55,
-          "dir": "WNW",
-          "mph": 8.3
-        },
-        {
-          "hours_ago": 54,
           "dir": "W",
           "mph": 8.9
         },
         {
-          "hours_ago": 52,
+          "hours_ago": 53,
           "dir": "WNW",
           "mph": 6.7
         },
         {
-          "hours_ago": 51,
+          "hours_ago": 52,
           "dir": "WNW",
           "mph": 5.1
         },
         {
-          "hours_ago": 50,
+          "hours_ago": 51,
           "dir": "W",
           "mph": 1.8
         },
         {
-          "hours_ago": 49,
+          "hours_ago": 50,
           "dir": "N",
           "mph": 0.9
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "N",
           "mph": 0.2
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "N",
           "mph": 0.7
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "SSE",
           "mph": 5.6
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "SSE",
           "mph": 8.5
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "SSE",
           "mph": 11.4
         },
         {
-          "hours_ago": 43,
+          "hours_ago": 44,
           "dir": "SE",
           "mph": 16.8
         },
         {
-          "hours_ago": 42,
+          "hours_ago": 43,
           "dir": "SSE",
           "mph": 14.3
         },
         {
-          "hours_ago": 41,
+          "hours_ago": 42,
           "dir": "SE",
           "mph": 18.3
         },
         {
-          "hours_ago": 40,
+          "hours_ago": 41,
           "dir": "SE",
           "mph": 20.1
         },
         {
-          "hours_ago": 39,
+          "hours_ago": 40,
           "dir": "SE",
           "mph": 23.0
         },
         {
-          "hours_ago": 38,
+          "hours_ago": 39,
           "dir": "SE",
           "mph": 18.1
+        },
+        {
+          "hours_ago": 38,
+          "dir": "SE",
+          "mph": 17.4
         },
         {
           "hours_ago": 37,
           "dir": "SE",
-          "mph": 17.4
-        },
-        {
-          "hours_ago": 36,
-          "dir": "SE",
           "mph": 16.8
         },
         {
-          "hours_ago": 35,
+          "hours_ago": 36,
           "dir": "SSE",
           "mph": 18.3
         },
         {
-          "hours_ago": 34,
+          "hours_ago": 35,
           "dir": "SSE",
           "mph": 19.5
         },
         {
-          "hours_ago": 33,
+          "hours_ago": 34,
           "dir": "SSE",
           "mph": 20.8
         },
         {
-          "hours_ago": 32,
+          "hours_ago": 33,
           "dir": "SSE",
           "mph": 18.6
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "S",
           "mph": 13.4
         },
         {
-          "hours_ago": 29,
+          "hours_ago": 30,
           "dir": "S",
           "mph": 15.7
         },
         {
-          "hours_ago": 28,
+          "hours_ago": 29,
           "dir": "SSE",
           "mph": 13.4
+        },
+        {
+          "hours_ago": 28,
+          "dir": "S",
+          "mph": 12.8
         },
         {
           "hours_ago": 27,
           "dir": "S",
-          "mph": 12.8
+          "mph": 12.1
         },
         {
           "hours_ago": 26,
           "dir": "S",
-          "mph": 12.1
-        },
-        {
-          "hours_ago": 25,
-          "dir": "S",
           "mph": 16.1
         },
         {
-          "hours_ago": 22,
+          "hours_ago": 23,
           "dir": "S",
           "mph": 14.1
         },
         {
-          "hours_ago": 21,
+          "hours_ago": 22,
           "dir": "S",
           "mph": 13.6
         },
         {
-          "hours_ago": 20,
+          "hours_ago": 21,
           "dir": "S",
           "mph": 11.0
         },
         {
-          "hours_ago": 19,
+          "hours_ago": 20,
           "dir": "SSW",
           "mph": 16.8
         },
         {
-          "hours_ago": 18,
+          "hours_ago": 19,
           "dir": "S",
           "mph": 16.1
         },
         {
-          "hours_ago": 17,
+          "hours_ago": 18,
           "dir": "S",
           "mph": 13.4
         },
         {
-          "hours_ago": 16,
+          "hours_ago": 17,
           "dir": "S",
           "mph": 16.1
         },
         {
-          "hours_ago": 15,
+          "hours_ago": 16,
           "dir": "S",
           "mph": 14.5
         },
         {
-          "hours_ago": 14,
+          "hours_ago": 15,
           "dir": "S",
           "mph": 12.8
         },
         {
-          "hours_ago": 13,
+          "hours_ago": 14,
           "dir": "S",
           "mph": 13.9
         },
         {
-          "hours_ago": 12,
+          "hours_ago": 13,
           "dir": "S",
           "mph": 11.0
         },
         {
-          "hours_ago": 11,
+          "hours_ago": 12,
           "dir": "S",
           "mph": 12.5
         },
         {
-          "hours_ago": 10,
+          "hours_ago": 11,
           "dir": "S",
           "mph": 10.1
         },
         {
-          "hours_ago": 9,
+          "hours_ago": 10,
           "dir": "SSE",
           "mph": 9.4
         },
         {
-          "hours_ago": 8,
+          "hours_ago": 9,
           "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 7,
+          "hours_ago": 8,
           "dir": "SSE",
           "mph": 13.6
         },
         {
-          "hours_ago": 6,
+          "hours_ago": 7,
           "dir": "SSE",
           "mph": 18.1
         },
         {
-          "hours_ago": 5,
+          "hours_ago": 6,
           "dir": "SSE",
           "mph": 15.2
         },
         {
-          "hours_ago": 4,
+          "hours_ago": 5,
           "dir": "SSE",
           "mph": 17.4
         },
         {
-          "hours_ago": 3,
+          "hours_ago": 4,
           "dir": "SE",
           "mph": 21.3
         },
         {
-          "hours_ago": 2,
+          "hours_ago": 3,
           "dir": "SSE",
           "mph": 21.7
         },
         {
-          "hours_ago": 1,
+          "hours_ago": 2,
           "dir": "SSE",
           "mph": 20.8
+        },
+        {
+          "hours_ago": 1,
+          "dir": "SSE",
+          "mph": 17.9
         }
       ],
       "label": "Kewaunee MET station (nearest continuously-reporting wind station)",
@@ -1665,50 +1870,50 @@
     },
     "KSUE": {
       "available": true,
-      "observed_at_utc": "2026-12-23T20:20:00+00:00",
-      "current_wind_dir": "SSE",
-      "current_wind_mph": 13.8,
-      "actual_hours_covered": 72,
+      "observed_at_utc": "2026-12-23T21:15:00+00:00",
+      "current_wind_dir": "S",
+      "current_wind_mph": 18.3,
+      "actual_hours_covered": 71,
       "hourly": [
         {
           "hours_ago": 72,
           "dir": "W",
-          "mph": 11.4
+          "mph": 8.1
         },
         {
           "hours_ago": 71,
           "dir": "W",
-          "mph": 8.1
+          "mph": 6.9
         },
         {
           "hours_ago": 70,
           "dir": "W",
-          "mph": 6.9
+          "mph": 8.1
         },
         {
           "hours_ago": 69,
           "dir": "W",
-          "mph": 8.1
+          "mph": 6.9
         },
         {
           "hours_ago": 68,
           "dir": "W",
-          "mph": 6.9
+          "mph": 8.1
         },
         {
           "hours_ago": 67,
           "dir": "W",
-          "mph": 8.1
+          "mph": 10.3
         },
         {
           "hours_ago": 66,
           "dir": "W",
-          "mph": 10.3
+          "mph": 12.7
         },
         {
           "hours_ago": 65,
           "dir": "W",
-          "mph": 12.7
+          "mph": 11.5
         },
         {
           "hours_ago": 64,
@@ -1718,42 +1923,42 @@
         {
           "hours_ago": 63,
           "dir": "W",
-          "mph": 11.5
+          "mph": 12.7
         },
         {
           "hours_ago": 62,
           "dir": "W",
-          "mph": 12.7
+          "mph": 11.5
         },
         {
           "hours_ago": 61,
-          "dir": "W",
-          "mph": 11.5
+          "dir": "WNW",
+          "mph": 12.8
         },
         {
           "hours_ago": 60,
           "dir": "WNW",
-          "mph": 12.8
+          "mph": 10.4
         },
         {
           "hours_ago": 59,
-          "dir": "WNW",
-          "mph": 10.4
+          "dir": "NW",
+          "mph": 12.8
         },
         {
           "hours_ago": 58,
           "dir": "NW",
-          "mph": 12.8
+          "mph": 10.4
         },
         {
           "hours_ago": 57,
           "dir": "NW",
-          "mph": 10.4
+          "mph": 12.7
         },
         {
           "hours_ago": 56,
           "dir": "NW",
-          "mph": 12.7
+          "mph": 10.4
         },
         {
           "hours_ago": 55,
@@ -1762,138 +1967,138 @@
         },
         {
           "hours_ago": 54,
-          "dir": "NW",
-          "mph": 10.4
-        },
-        {
-          "hours_ago": 53,
           "dir": "WNW",
           "mph": 8.1
         },
         {
-          "hours_ago": 52,
+          "hours_ago": 53,
           "dir": "W",
           "mph": 6.9
         },
         {
-          "hours_ago": 51,
+          "hours_ago": 52,
           "dir": "WSW",
           "mph": 4.6
         },
         {
-          "hours_ago": 50,
+          "hours_ago": 51,
           "dir": "WSW",
           "mph": 5.7
         },
         {
-          "hours_ago": 49,
+          "hours_ago": 50,
           "dir": "SSW",
           "mph": 3.4
         },
         {
-          "hours_ago": 48,
+          "hours_ago": 49,
           "dir": "S",
           "mph": 3.4
         },
         {
-          "hours_ago": 47,
+          "hours_ago": 48,
           "dir": "E",
           "mph": 5.8
         },
         {
-          "hours_ago": 46,
+          "hours_ago": 47,
           "dir": "SE",
           "mph": 3.4
         },
         {
-          "hours_ago": 45,
+          "hours_ago": 46,
           "dir": "SE",
           "mph": 4.6
         },
         {
-          "hours_ago": 44,
+          "hours_ago": 45,
           "dir": "SE",
           "mph": 5.7
         },
         {
-          "hours_ago": 43,
+          "hours_ago": 44,
           "dir": "SE",
           "mph": 9.2
         },
         {
-          "hours_ago": 42,
+          "hours_ago": 43,
           "dir": "SE",
           "mph": 11.5
         },
         {
-          "hours_ago": 41,
+          "hours_ago": 42,
           "dir": "SE",
           "mph": 11.4
         },
         {
-          "hours_ago": 40,
+          "hours_ago": 41,
           "dir": "SE",
           "mph": 10.4
         },
         {
-          "hours_ago": 39,
+          "hours_ago": 40,
           "dir": "SE",
           "mph": 15.0
         },
         {
-          "hours_ago": 38,
+          "hours_ago": 39,
           "dir": "SE",
           "mph": 16.1
         },
         {
-          "hours_ago": 37,
+          "hours_ago": 38,
           "dir": "SE",
           "mph": 15.0
         },
         {
-          "hours_ago": 36,
+          "hours_ago": 37,
           "dir": "SE",
           "mph": 21.9
         },
         {
-          "hours_ago": 35,
+          "hours_ago": 36,
           "dir": "SE",
           "mph": 17.3
         },
         {
-          "hours_ago": 34,
+          "hours_ago": 35,
           "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 33,
+          "hours_ago": 34,
           "dir": "SSE",
           "mph": 17.3
         },
         {
-          "hours_ago": 32,
+          "hours_ago": 33,
           "dir": "SSE",
           "mph": 13.8
         },
         {
-          "hours_ago": 31,
+          "hours_ago": 32,
           "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 30,
+          "hours_ago": 31,
           "dir": "SSE",
           "mph": 12.7
         },
         {
-          "hours_ago": 29,
+          "hours_ago": 30,
           "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 28,
+          "hours_ago": 29,
           "dir": "S",
           "mph": 13.9
+        },
+        {
+          "hours_ago": 28,
+          "dir": "S",
+          "mph": 15.0
         },
         {
           "hours_ago": 27,
@@ -1908,42 +2113,42 @@
         {
           "hours_ago": 25,
           "dir": "S",
-          "mph": 15.0
+          "mph": 17.3
         },
         {
           "hours_ago": 24,
           "dir": "S",
-          "mph": 17.3
+          "mph": 16.1
         },
         {
           "hours_ago": 23,
           "dir": "S",
-          "mph": 16.1
+          "mph": 13.8
         },
         {
           "hours_ago": 22,
           "dir": "S",
-          "mph": 13.8
+          "mph": 16.1
         },
         {
           "hours_ago": 21,
           "dir": "S",
-          "mph": 16.1
+          "mph": 13.8
         },
         {
           "hours_ago": 20,
           "dir": "S",
-          "mph": 13.8
+          "mph": 13.9
         },
         {
           "hours_ago": 19,
           "dir": "S",
-          "mph": 13.9
+          "mph": 12.7
         },
         {
           "hours_ago": 18,
           "dir": "S",
-          "mph": 12.7
+          "mph": 13.9
         },
         {
           "hours_ago": 17,
@@ -1953,82 +2158,82 @@
         {
           "hours_ago": 16,
           "dir": "S",
-          "mph": 13.9
+          "mph": 15.0
         },
         {
           "hours_ago": 15,
           "dir": "S",
-          "mph": 15.0
+          "mph": 12.7
         },
         {
           "hours_ago": 14,
           "dir": "S",
-          "mph": 12.7
+          "mph": 16.1
         },
         {
           "hours_ago": 13,
           "dir": "S",
-          "mph": 16.1
+          "mph": 15.0
         },
         {
           "hours_ago": 12,
           "dir": "S",
-          "mph": 15.0
+          "mph": 12.7
         },
         {
           "hours_ago": 11,
           "dir": "S",
-          "mph": 12.7
+          "mph": 11.5
         },
         {
           "hours_ago": 10,
           "dir": "S",
-          "mph": 11.5
+          "mph": 15.0
         },
         {
           "hours_ago": 9,
           "dir": "S",
-          "mph": 15.0
-        },
-        {
-          "hours_ago": 8,
-          "dir": "S",
           "mph": 18.4
         },
         {
-          "hours_ago": 7,
+          "hours_ago": 8,
           "dir": "SSE",
           "mph": 17.2
         },
         {
-          "hours_ago": 6,
+          "hours_ago": 7,
           "dir": "SSE",
           "mph": 16.1
         },
         {
-          "hours_ago": 5,
+          "hours_ago": 6,
           "dir": "SSE",
           "mph": 15.0
         },
         {
-          "hours_ago": 4,
+          "hours_ago": 5,
           "dir": "SSE",
           "mph": 12.8
         },
         {
-          "hours_ago": 3,
+          "hours_ago": 4,
           "dir": "SSE",
           "mph": 18.4
         },
         {
-          "hours_ago": 2,
+          "hours_ago": 3,
           "dir": "S",
+          "mph": 19.6
+        },
+        {
+          "hours_ago": 2,
+          "dir": "SSE",
           "mph": 19.6
         },
         {
           "hours_ago": 1,
           "dir": "SSE",
-          "mph": 19.6
+          "mph": 17.3
         }
       ],
       "label": "Door County Cherryland Airport, Sturgeon Bay (nearest continuously-reporting wind station)",
@@ -2061,7 +2266,7 @@
     "model": "NOAA Lake Michigan\u2013Huron Operational Forecast System (LMHOFS)",
     "source_tier": "MODELED",
     "run_time_utc": "2026-12-23T18:00:00+00:00",
-    "run_age_hours": 3.1,
+    "run_age_hours": 4.1,
     "stale": false,
     "disclose_age": false,
     "mesh_node_count": 90806,
@@ -2201,15 +2406,15 @@
             "ends_hours_ago": 1,
             "calm_hours": 1,
             "calm_share_pct": 1.4,
-            "avg_component": 0.629,
+            "avg_component": 0.622,
             "recent_component": 0.406,
             "onshore_shift": false,
             "top_dirs": [
               "S",
-              "W"
+              "SSE"
             ],
             "source": "ESTIMATED",
-            "text": "Wind has come mostly from the south and west over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore. This pier has no wind sensor of its own, so the reading comes from Manitowoc Airport."
+            "text": "Wind has come mostly from the south and south-southeast over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore. This pier has no wind sensor of its own, so the reading comes from Manitowoc Airport."
           },
           "tier": "Measured",
           "tier_symbol": "\u25cf",
@@ -2265,19 +2470,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 3.1,
         "wind": {
           "dir": "SSE",
-          "mph": 11.5,
+          "mph": 17.3,
           "mph_low": null,
           "mph_high": null,
           "source": "ESTIMATED",
           "source_name": "Manitowoc Airport",
-          "observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "age_hours": 0.8,
+          "observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "age_hours": 0.9,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Manitowoc Airport",
@@ -2293,7 +2498,7 @@
           "own_station_label": "Neshotah Park Met Station (GLOS Seagull, ~0.6 mi from the Two Rivers pier \u2014 wind only, replaces KMTW/Manitowoc Airport as of v21)",
           "own_station_available": true,
           "own_station_observed_at_utc": "2026-12-22T23:40:00+00:00",
-          "own_station_age_hours": 21.5,
+          "own_station_age_hours": 22.5,
           "own_station_is_supplying": false,
           "fallback_after_hours": 12
         },
@@ -2313,10 +2518,10 @@
     },
     "manitowoc": {
       "name": "Manitowoc",
-      "score": 50,
+      "score": 43,
       "band": {
-        "label": "Fair",
-        "tone": "gold"
+        "label": "Slow",
+        "tone": "warn"
       },
       "incomplete": false,
       "capped": {
@@ -2340,15 +2545,15 @@
             "ends_hours_ago": 1,
             "calm_hours": 1,
             "calm_share_pct": 1.4,
-            "avg_component": 0.629,
+            "avg_component": 0.622,
             "recent_component": 0.406,
             "onshore_shift": false,
             "top_dirs": [
               "S",
-              "W"
+              "SSE"
             ],
             "source": "LIVE",
-            "text": "Wind has come mostly from the south and west over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore."
+            "text": "Wind has come mostly from the south and south-southeast over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore."
           },
           "tier": "Measured",
           "tier_symbol": "\u25cf",
@@ -2366,13 +2571,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 14,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -2404,19 +2609,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 4.1,
         "wind": {
           "dir": "SSE",
-          "mph": 11.5,
+          "mph": 17.3,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "age_hours": 0.8,
+          "observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "age_hours": 0.9,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Manitowoc Airport",
@@ -2431,31 +2636,31 @@
           "own_station_key": "mtw",
           "own_station_label": "Manitowoc Airport",
           "own_station_available": true,
-          "own_station_observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "own_station_age_hours": 0.8,
+          "own_station_observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "own_station_age_hours": 0.9,
           "own_station_is_supplying": true,
           "fallback_after_hours": 12
         },
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "at_pier",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 8.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Two Rivers to Sheboygan WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
         "pressure_hpa": null,
         "pressure_tendency_3h_hpa": null
       }
     },
     "sheboygan": {
       "name": "Sheboygan",
-      "score": 50,
+      "score": 43,
       "band": {
-        "label": "Fair",
-        "tone": "gold"
+        "label": "Slow",
+        "tone": "warn"
       },
       "incomplete": false,
       "capped": {
@@ -2479,8 +2684,8 @@
             "ends_hours_ago": 1,
             "calm_hours": 3,
             "calm_share_pct": 4.2,
-            "avg_component": 0.556,
-            "recent_component": 0.579,
+            "avg_component": 0.563,
+            "recent_component": 0.618,
             "onshore_shift": false,
             "top_dirs": [
               "S",
@@ -2505,13 +2710,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 14,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -2543,19 +2748,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 3.5,
         "wind": {
           "dir": "S",
-          "mph": 16.1,
+          "mph": 15.0,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "age_hours": 0.8,
+          "observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "age_hours": 0.9,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
@@ -2570,28 +2775,28 @@
           "own_station_key": "KSBM",
           "own_station_label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
           "own_station_available": true,
-          "own_station_observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "own_station_age_hours": 0.8,
+          "own_station_observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "own_station_age_hours": 0.9,
           "own_station_is_supplying": true,
           "fallback_after_hours": 12
         },
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "at_pier",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 8.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Sheboygan to Port Washington WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
-        "pressure_hpa": 989.9,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
+        "pressure_hpa": 989.6,
         "pressure_tendency_3h_hpa": null
       }
     },
     "kewaunee": {
       "name": "Kewaunee",
-      "score": 49,
+      "score": 42,
       "band": {
         "label": "Slow",
         "tone": "warn"
@@ -2619,14 +2824,14 @@
             "calm_hours": 0,
             "calm_share_pct": 0.0,
             "avg_component": 0.571,
-            "recent_component": 0.611,
+            "recent_component": 0.572,
             "onshore_shift": false,
             "top_dirs": [
-              "S",
-              "SSE"
+              "SSE",
+              "S"
             ],
             "source": "LIVE",
-            "text": "Wind has come mostly from the south and south-southeast over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore."
+            "text": "Wind has come mostly from the south-southeast and south over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore."
           },
           "tier": "Measured",
           "tier_symbol": "\u25cf",
@@ -2644,13 +2849,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 14,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -2682,19 +2887,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 3.4,
         "wind": {
           "dir": "SSE",
-          "mph": 20.8,
+          "mph": 17.9,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-23T20:00:00+00:00",
-          "age_hours": 1.1,
+          "observed_at_utc": "2026-12-23T20:48:00+00:00",
+          "age_hours": 1.3,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Kewaunee MET station (nearest continuously-reporting wind station)",
@@ -2709,28 +2914,28 @@
           "own_station_key": "kww",
           "own_station_label": "Kewaunee MET station (nearest continuously-reporting wind station)",
           "own_station_available": true,
-          "own_station_observed_at_utc": "2026-12-23T20:00:00+00:00",
-          "own_station_age_hours": 1.1,
+          "own_station_observed_at_utc": "2026-12-23T20:48:00+00:00",
+          "own_station_age_hours": 1.3,
           "own_station_is_supplying": true,
           "fallback_after_hours": 12
         },
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "at_pier",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 8.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Sturgeon Bay to Two Rivers WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
         "pressure_hpa": null,
         "pressure_tendency_3h_hpa": null
       }
     },
     "algoma": {
       "name": "Algoma",
-      "score": 49,
+      "score": 42,
       "band": {
         "label": "Slow",
         "tone": "warn"
@@ -2760,14 +2965,14 @@
             "calm_hours": 0,
             "calm_share_pct": 0.0,
             "avg_component": 0.571,
-            "recent_component": 0.611,
+            "recent_component": 0.572,
             "onshore_shift": false,
             "top_dirs": [
-              "S",
-              "SSE"
+              "SSE",
+              "S"
             ],
             "source": "ESTIMATED",
-            "text": "Wind has come mostly from the south and south-southeast over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore. This pier has no wind sensor of its own, so the reading comes from Kewaunee."
+            "text": "Wind has come mostly from the south-southeast and south over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore. This pier has no wind sensor of its own, so the reading comes from Kewaunee."
           },
           "tier": "Measured",
           "tier_symbol": "\u25cf",
@@ -2785,13 +2990,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 14,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -2823,19 +3028,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 2.8,
         "wind": {
           "dir": "SSE",
-          "mph": 20.8,
+          "mph": 17.9,
           "mph_low": null,
           "mph_high": null,
           "source": "ESTIMATED",
           "source_name": "Kewaunee",
-          "observed_at_utc": "2026-12-23T20:00:00+00:00",
-          "age_hours": 1.1,
+          "observed_at_utc": "2026-12-23T20:48:00+00:00",
+          "age_hours": 1.3,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Kewaunee MET station (nearest continuously-reporting wind station)",
@@ -2858,23 +3063,23 @@
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "borrowed",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 8.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Sturgeon Bay to Two Rivers WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
         "pressure_hpa": null,
         "pressure_tendency_3h_hpa": null
       }
     },
     "sturgeon_bay": {
       "name": "Sturgeon Bay",
-      "score": 50,
+      "score": 43,
       "band": {
-        "label": "Fair",
-        "tone": "gold"
+        "label": "Slow",
+        "tone": "warn"
       },
       "incomplete": false,
       "capped": {
@@ -2898,15 +3103,15 @@
             "ends_hours_ago": 1,
             "calm_hours": 0,
             "calm_share_pct": 0.0,
-            "avg_component": 0.64,
-            "recent_component": 0.771,
+            "avg_component": 0.634,
+            "recent_component": 0.732,
             "onshore_shift": false,
             "top_dirs": [
               "S",
-              "W"
+              "SSE"
             ],
             "source": "LIVE",
-            "text": "Wind has come mostly from the south and west over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore."
+            "text": "Wind has come mostly from the south and south-southeast over the past 3 days. Under PierBite's wind model, wind from that quarter can pull colder water in toward the shore."
           },
           "tier": "Measured",
           "tier_symbol": "\u25cf",
@@ -2924,13 +3129,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 14,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -2962,19 +3167,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 2.1,
         "wind": {
-          "dir": "SSE",
-          "mph": 13.8,
+          "dir": "S",
+          "mph": 18.3,
           "mph_low": null,
           "mph_high": null,
           "source": "LIVE",
           "source_name": null,
-          "observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "age_hours": 0.8,
+          "observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "age_hours": 0.9,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Door County Cherryland Airport, Sturgeon Bay (nearest continuously-reporting wind station)",
@@ -2997,23 +3202,23 @@
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "at_pier",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 8.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Sturgeon Bay to Two Rivers WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
         "pressure_hpa": null,
         "pressure_tendency_3h_hpa": null
       }
     },
     "port_washington": {
       "name": "Port Washington",
-      "score": 51,
+      "score": 44,
       "band": {
-        "label": "Fair",
-        "tone": "gold"
+        "label": "Slow",
+        "tone": "warn"
       },
       "incomplete": false,
       "capped": {
@@ -3039,8 +3244,8 @@
             "ends_hours_ago": 1,
             "calm_hours": 3,
             "calm_share_pct": 4.2,
-            "avg_component": 0.556,
-            "recent_component": 0.579,
+            "avg_component": 0.563,
+            "recent_component": 0.618,
             "onshore_shift": false,
             "top_dirs": [
               "S",
@@ -3065,13 +3270,13 @@
         },
         {
           "label": "Lake Conditions",
-          "score": null,
+          "score": 14,
           "weight": 20,
-          "source": "MISSING",
+          "source": "FORECAST",
           "source_name": null,
-          "tier": "Unknown",
-          "tier_symbol": "\u25cb",
-          "locality": null
+          "tier": "Forecast",
+          "tier_symbol": "\u25d4",
+          "locality": "area"
         },
         {
           "label": "Clarity / Storm",
@@ -3103,19 +3308,19 @@
         "water_temp_tier_symbol": "\u25d0",
         "water_temp_locality": "at_pier",
         "water_temp_model_run_utc": "2026-12-23T18:00:00+00:00",
-        "water_temp_model_age_hours": 3.1,
+        "water_temp_model_age_hours": 4.1,
         "water_temp_model_disclose_age": false,
         "water_change_24h_f": null,
         "water_change_72h_f": 4.7,
         "wind": {
           "dir": "S",
-          "mph": 16.1,
+          "mph": 15.0,
           "mph_low": null,
           "mph_high": null,
           "source": "ESTIMATED",
           "source_name": "Sheboygan Airport",
-          "observed_at_utc": "2026-12-23T20:20:00+00:00",
-          "age_hours": 0.8,
+          "observed_at_utc": "2026-12-23T21:15:00+00:00",
+          "age_hours": 0.9,
           "wind_model": "upwelling_v2"
         },
         "wind_station_label": "Sheboygan County Memorial Airport (nearest continuously-reporting wind station)",
@@ -3138,13 +3343,13 @@
         "wind_tier": "Measured",
         "wind_tier_symbol": "\u25cf",
         "wind_locality": "borrowed",
-        "wave_ft": null,
-        "wave_source": null,
-        "wave_station_label": null,
+        "wave_ft": 8.0,
+        "wave_source": "FORECAST",
+        "wave_station_label": "NWS marine forecast \u2014 Port Washington to North Point Light WI",
         "wave_distance_mi": null,
-        "wave_tier": "Unknown",
-        "wave_tier_symbol": "\u25cb",
-        "wave_locality": null,
+        "wave_tier": "Forecast",
+        "wave_tier_symbol": "\u25d4",
+        "wave_locality": "area",
         "pressure_hpa": null,
         "pressure_tendency_3h_hpa": null
       }
